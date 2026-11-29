@@ -180,7 +180,7 @@
     "office": "LCH"
   },
   "30.0938,-95.9961": {
-    "checked_at": "2026-10-08T17:21:22.869669+00:00",
+    "checked_at": "2026-11-29T17:58:09.995294+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/HGX/39,109/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/HGX/39,109/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/HGX/39,109",
@@ -324,7 +324,7 @@
     "office": "FWD"
   },
   "31.6257,-94.6444": {
-    "checked_at": "2026-10-23T17:54:18.902083+00:00",
+    "checked_at": "2026-11-29T17:58:09.776787+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/SHV/40,29/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/SHV/40,29/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/SHV/40,29",
@@ -855,7 +855,7 @@
     "office": "OUN"
   },
   "35.2258,-80.8528": {
-    "checked_at": "2026-09-14T16:24:33.637742+00:00",
+    "checked_at": "2026-11-29T17:58:08.875359+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/GSP/118,65/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/GSP/118,65/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/GSP/118,65",
@@ -1215,7 +1215,7 @@
     "office": "MTR"
   },
   "37.3544,-79.1750": {
-    "checked_at": "2026-10-26T16:49:45.668082+00:00",
+    "checked_at": "2026-11-29T17:58:08.576499+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/RNK/101,76/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/RNK/101,76/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/RNK/101,76",
@@ -2277,7 +2277,7 @@
     "office": "GRR"
   },
   "43.6029,-116.1959": {
-    "checked_at": "2026-10-26T16:49:47.898488+00:00",
+    "checked_at": "2026-11-29T17:58:08.788109+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/BOI/134,85/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/BOI/134,85/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/BOI/134,85",
