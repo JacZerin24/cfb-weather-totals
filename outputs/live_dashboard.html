@@ -82,13 +82,13 @@
       </div>
       <div class="hero-card hero-side">
         <div><span class="eyebrow">Slate</span><br><strong>2026 · Week 14</strong></div>
-        <div><span class="eyebrow">Updated</span><br><strong>Nov 29, 2026 · 11:58 AM CT</strong></div>
+        <div><span class="eyebrow">Updated</span><br><strong>Nov 29, 2026 · 12:47 PM CT</strong></div>
         <div><span class="eyebrow">Mode</span><br><strong>Research / paper tracking</strong></div>
       </div>
     </div>
     <div class="metrics">
       <div class="metric"><div class="label">Games scheduled</div><div class="value">18</div></div>
-      <div class="metric"><div class="label">Current totals</div><div class="value">17</div></div>
+      <div class="metric"><div class="label">Current totals</div><div class="value">18</div></div>
       <div class="metric"><div class="label">Qualifying targets</div><div class="value">2</div></div>
       <div class="metric"><div class="label">NWS-ready outdoor</div><div class="value">12</div></div>
     </div>
@@ -98,7 +98,7 @@
     <section id="map">
       <div class="section-head"><div><div class="eyebrow">Geographic slate overview</div><h2>Weekly status map</h2></div><p>Every scheduled game stays visible, including games without a current total.</p></div>
       <div class="map-panel">
-        <div class="map-toolbar"><div class="division-filters" id="divisionFilters"><button type="button" class="division-filter active" data-division="ALL">All <strong>18</strong></button><button type="button" class="division-filter" data-division="FBS">FBS <strong>9</strong></button><button type="button" class="division-filter" data-division="FCS">FCS <strong>9</strong></button><button type="button" class="division-filter" data-division="OTHER">Other <strong>0</strong></button></div><div class="map-filters"><button type="button" class="map-filter active" data-map-status="ALL"><span class="map-dot all-dot"></span>All <strong>18</strong></button><button type="button" class="map-filter" data-map-status="QUALIFIES"><span class="map-dot" style="background:#22c55e"></span>QUALIFIES <strong>2</strong></button><button type="button" class="map-filter" data-map-status="LEAN"><span class="map-dot" style="background:#8b5cf6"></span>LEAN <strong>0</strong></button><button type="button" class="map-filter" data-map-status="WATCH"><span class="map-dot" style="background:#f59e0b"></span>WATCH <strong>0</strong></button><button type="button" class="map-filter" data-map-status="NO PLAY"><span class="map-dot" style="background:#ef4444"></span>NO PLAY <strong>15</strong></button><button type="button" class="map-filter" data-map-status="NO LINE"><span class="map-dot" style="background:#64748b"></span>NO LINE <strong>1</strong></button></div><div class="map-count" id="mapCount">Showing 18 mapped games</div></div>
+        <div class="map-toolbar"><div class="division-filters" id="divisionFilters"><button type="button" class="division-filter active" data-division="ALL">All <strong>18</strong></button><button type="button" class="division-filter" data-division="FBS">FBS <strong>9</strong></button><button type="button" class="division-filter" data-division="FCS">FCS <strong>9</strong></button><button type="button" class="division-filter" data-division="OTHER">Other <strong>0</strong></button></div><div class="map-filters"><button type="button" class="map-filter active" data-map-status="ALL"><span class="map-dot all-dot"></span>All <strong>18</strong></button><button type="button" class="map-filter" data-map-status="QUALIFIES"><span class="map-dot" style="background:#22c55e"></span>QUALIFIES <strong>2</strong></button><button type="button" class="map-filter" data-map-status="LEAN"><span class="map-dot" style="background:#8b5cf6"></span>LEAN <strong>0</strong></button><button type="button" class="map-filter" data-map-status="WATCH"><span class="map-dot" style="background:#f59e0b"></span>WATCH <strong>0</strong></button><button type="button" class="map-filter" data-map-status="NO PLAY"><span class="map-dot" style="background:#ef4444"></span>NO PLAY <strong>16</strong></button><button type="button" class="map-filter" data-map-status="NO LINE"><span class="map-dot" style="background:#64748b"></span>NO LINE <strong>0</strong></button></div><div class="map-count" id="mapCount">Showing 18 mapped games</div></div>
         <div id="weekMap" role="region" aria-label="Interactive map of this week's college football games by model status"></div>
         <div class="map-note">Marker colors: green qualifies · purple lean · amber watch · red no play · gray no line. Every scheduled game currently has usable venue coordinates.</div>
       </div>
@@ -227,6 +227,15 @@
             <td>FCS-only model points over; the FCS research track has not validated an over production strategy.</td>
           </tr>
         
+          <tr data-status="NO PLAY" data-division="FBS">
+            <td><span class="badge no-play">NO PLAY</span></td>
+            <td><strong>North Texas @ UTSA</strong><br><span class="small">Sat Dec 5 · 7:00 PM CT</span></td>
+            <td>O/U 53.5 · DraftKings · 2 providers</td>
+            <td>Indoor / dome</td>
+            <td>OVER edge 4.0 · projected total 57.5<br><span class="small">selected total above market median</span></td>
+            <td>Model points over, but overs did not validate as the production direction.</td>
+          </tr>
+        
           <tr data-status="NO PLAY" data-division="FCS">
             <td><span class="badge no-play">NO PLAY</span></td>
             <td><strong>Alabama A&amp;M @ Prairie View A&amp;M</strong><br><span class="small">Sat Dec 5 · 1:00 PM CT</span></td>
@@ -236,21 +245,12 @@
             <td>FCS-only model does not meet the conservative under-edge screen.</td>
           </tr>
         
-          <tr data-status="NO PLAY" data-division="FCS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Tennessee Tech @ Youngstown State</strong><br><span class="small">Sat Dec 5 · 11:00 AM CT</span></td>
-            <td>O/U 61.5 · FanDuel (Odds API) · 1 providers</td>
-            <td>50°F · wind 16 mph, gust 25 · RH 72% · PoP 33%</td>
-            <td>OVER edge 3.5 · projected total 65.0<br><span class="small">refinement: total≥60 + wind≥10; FCS-only HGB; FCS 56+ total</span></td>
-            <td>FCS-only model does not meet the conservative under-edge screen.</td>
-          </tr>
-        
           <tr data-status="NO PLAY" data-division="FBS">
             <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>North Texas @ UTSA</strong><br><span class="small">Sat Dec 5 · 7:00 PM CT</span></td>
-            <td>O/U 53.5 · DraftKings · 1 providers</td>
-            <td>Indoor / dome</td>
-            <td>OVER edge 3.4 · projected total 56.9</td>
+            <td><strong>Louisiana Tech @ Georgia Southern</strong><br><span class="small">Fri Dec 4 · 6:00 PM CT</span></td>
+            <td>O/U 51.5 · Bovada · 1 providers</td>
+            <td>71°F · wind 6 mph, gust 15 · RH 90% · PoP 52%</td>
+            <td>OVER edge 2.9 · projected total 54.4</td>
             <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
           </tr>
         
@@ -266,7 +266,7 @@
           <tr data-status="NO PLAY" data-division="FBS">
             <td><span class="badge no-play">NO PLAY</span></td>
             <td><strong>Texas Tech @ Utah</strong><br><span class="small">Fri Dec 4 · 7:00 PM CT</span></td>
-            <td>O/U 60.5 · DraftKings · 1 providers</td>
+            <td>O/U 60.5 · DraftKings · 2 providers</td>
             <td>Indoor / dome</td>
             <td>UNDER edge 2.4 · projected total 58.1</td>
             <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
@@ -274,26 +274,8 @@
         
           <tr data-status="NO PLAY" data-division="FBS">
             <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Texas @ Georgia</strong><br><span class="small">Sat Dec 5 · 3:00 PM CT</span></td>
-            <td>O/U 44.5 · DraftKings · 1 providers</td>
-            <td>Indoor / dome</td>
-            <td>OVER edge 1.9 · projected total 46.4</td>
-            <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FBS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Louisiana Tech @ Georgia Southern</strong><br><span class="small">Fri Dec 4 · 6:00 PM CT</span></td>
-            <td>O/U 51.5 · Bovada (Odds API) · 9 providers</td>
-            <td>71°F · wind 6 mph, gust 15 · RH 90% · PoP 52%</td>
-            <td>OVER edge 1.8 · projected total 53.3</td>
-            <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FBS">
-            <td><span class="badge no-play">NO PLAY</span></td>
             <td><strong>San Diego State @ Boise State</strong><br><span class="small">Fri Dec 4 · 7:00 PM CT</span></td>
-            <td>O/U 57.5 · DraftKings · 1 providers</td>
+            <td>O/U 57.5 · DraftKings · 2 providers</td>
             <td>44°F · wind 2 mph, gust 6 · RH 73% · PoP 13%</td>
             <td>UNDER edge 1.4 · projected total 56.1</td>
             <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
@@ -319,8 +301,26 @@
         
           <tr data-status="NO PLAY" data-division="FBS">
             <td><span class="badge no-play">NO PLAY</span></td>
+            <td><strong>Texas @ Georgia</strong><br><span class="small">Sat Dec 5 · 3:00 PM CT</span></td>
+            <td>O/U 44.5 · DraftKings · 2 providers</td>
+            <td>Indoor / dome</td>
+            <td>OVER edge 0.8 · projected total 45.3</td>
+            <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
+          </tr>
+        
+          <tr data-status="NO PLAY" data-division="FBS">
+            <td><span class="badge no-play">NO PLAY</span></td>
+            <td><strong>Toledo @ Buffalo</strong><br><span class="small">Sat Dec 5 · 11:00 AM CT</span></td>
+            <td>O/U 49.0 · Bovada · 1 providers</td>
+            <td>Indoor / dome</td>
+            <td>OVER edge 0.6 · projected total 49.6</td>
+            <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
+          </tr>
+        
+          <tr data-status="NO PLAY" data-division="FBS">
+            <td><span class="badge no-play">NO PLAY</span></td>
             <td><strong>Jacksonville State @ Liberty</strong><br><span class="small">Fri Dec 4 · 6:00 PM CT</span></td>
-            <td>O/U 52.5 · DraftKings · 1 providers</td>
+            <td>O/U 52.5 · DraftKings · 2 providers</td>
             <td>58°F · wind 7 mph, gust 17 · RH 92% · PoP 81%</td>
             <td>UNDER edge 0.5 · projected total 52.0</td>
             <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
@@ -328,29 +328,29 @@
         
           <tr data-status="NO PLAY" data-division="FBS">
             <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Toledo @ Buffalo</strong><br><span class="small">Sat Dec 5 · 11:00 AM CT</span></td>
-            <td>O/U 50.0 · BetOnline.ag (Odds API) · 9 providers</td>
+            <td><strong>Indiana @ UCLA</strong><br><span class="small">Sat Dec 5 · 7:00 PM CT</span></td>
+            <td>O/U 39.5 · Bovada · 1 providers</td>
             <td>Indoor / dome</td>
-            <td>OVER edge 0.1 · projected total 50.1</td>
+            <td>UNDER edge 0.4 · projected total 39.1</td>
             <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
+          </tr>
+        
+          <tr data-status="NO PLAY" data-division="FCS">
+            <td><span class="badge no-play">NO PLAY</span></td>
+            <td><strong>Tennessee Tech @ Youngstown State</strong><br><span class="small">Sat Dec 5 · 11:00 AM CT</span></td>
+            <td>O/U 61.5 · FanDuel (Odds API) · 1 providers</td>
+            <td>49°F · wind 15 mph, gust 25 · RH 73% · PoP 26%</td>
+            <td>OVER edge 0.3 · projected total 61.8<br><span class="small">refinement: total≥60 + wind≥10; FCS-only HGB; FCS 56+ total</span></td>
+            <td>FCS-only model does not meet the conservative under-edge screen.</td>
           </tr>
         
           <tr data-status="NO PLAY" data-division="FBS">
             <td><span class="badge no-play">NO PLAY</span></td>
             <td><strong>Wake Forest @ Miami</strong><br><span class="small">Sat Dec 5 · 11:00 AM CT</span></td>
-            <td>O/U 58.5 · DraftKings · 1 providers</td>
+            <td>O/U 58.5 · DraftKings · 2 providers</td>
             <td>67°F · wind 14 mph, gust 23 · RH 78% · PoP 15%</td>
             <td>UNDER edge 0.1 · projected total 58.4<br><span class="small">refinement: total≥58 + wind≥12</span></td>
             <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
-          </tr>
-        
-          <tr data-status="NO LINE" data-division="FBS">
-            <td><span class="badge no-line">NO LINE</span></td>
-            <td><strong>Indiana @ UCLA</strong><br><span class="small">Sat Dec 5 · 7:00 PM CT</span></td>
-            <td>No current total</td>
-            <td>Indoor / dome</td>
-            <td>Not scored</td>
-            <td>No current market total is available.</td>
           </tr>
         </tbody></table></div>
       </div>
@@ -359,7 +359,7 @@
   <footer class="shell">Historical results do not guarantee future outcomes. The production board remains in paper-tracking mode while live 2026 forecasts and market totals are accumulated and compared with closing lines/results.</footer>
   <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
-    const gamePoints = [{"game_id": "401934107", "lat": 44.3210182, "lon": -96.7801386, "status": "QUALIFIES", "away": "Weber State", "home": "South Dakota State", "kickoff": "Sat Dec 5 · 2:00 PM CT", "venue": "Dana J. Dykhouse Stadium", "location": "Brookings, SD", "market": "O/U 62.5 · FanDuel (Odds API)", "model": "UNDER edge 10.4 · projected total 52.1", "weather": "37°F · wind 10 mph, gust 21 · RH 56% · PoP 0%", "reason": "FCS-only HGB under edge ≥7.5 with a 56+ total; this screen was positive in each 2023-2025 walk-forward test season.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934106", "lat": 32.2191836, "lon": -98.2130634, "status": "QUALIFIES", "away": "Montana", "home": "Tarleton State", "kickoff": "Sat Dec 5 · 3:00 PM CT", "venue": "Memorial Stadium (Stephenville, TX)", "location": "Stephenville, TX", "market": "O/U 66.5 · FanDuel (Odds API)", "model": "UNDER edge 10.1 · projected total 56.4", "weather": "57°F · wind 7 mph, gust 15 · RH 51% · PoP 5%", "reason": "FCS-only HGB under edge ≥7.5 with a 56+ total; this screen was positive in each 2023-2025 walk-forward test season.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934108", "lat": 30.04313, "lon": -94.069963, "status": "NO PLAY", "away": "Austin Peay", "home": "Lamar", "kickoff": "Sat Dec 5 · 1:00 PM CT", "venue": "Provost Umphrey Stadium", "location": "Beaumont, TX", "market": "O/U 53.5 · FanDuel (Odds API)", "model": "OVER edge 9.0 · projected total 62.5", "weather": "67°F · wind 5 mph, gust 9 · RH 63% · PoP 15%", "reason": "FCS-only model points over; the FCS research track has not validated an over production strategy.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934109", "lat": 31.625719, "lon": -94.6444034, "status": "NO PLAY", "away": "Lehigh", "home": "Stephen F. Austin", "kickoff": "Sat Dec 5 · 1:00 PM CT", "venue": "Homer Bryce Stadium", "location": "Nacogdoches, TX", "market": "O/U 48.5 · FanDuel (Odds API)", "model": "OVER edge 8.2 · projected total 56.7", "weather": "63°F · wind 6 mph, gust 13 · RH 65% · PoP 8%", "reason": "FCS-only model points over; the FCS research track has not validated an over production strategy.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401872642", "lat": 30.0937874, "lon": -95.9960913, "status": "NO PLAY", "away": "Alabama A&M", "home": "Prairie View A&M", "kickoff": "Sat Dec 5 · 1:00 PM CT", "venue": "Panther Stadium", "location": "Prairie View, TX", "market": "O/U 49.5 · FanDuel (Odds API)", "model": "OVER edge 3.7 · projected total 53.2", "weather": "69°F · wind 6 mph, gust 9 · RH 66% · PoP 14%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934110", "lat": 41.1092964, "lon": -80.6501885, "status": "NO PLAY", "away": "Tennessee Tech", "home": "Youngstown State", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Stambaugh Stadium", "location": "Youngstown, OH", "market": "O/U 61.5 · FanDuel (Odds API)", "model": "OVER edge 3.5 · projected total 65.0", "weather": "50°F · wind 16 mph, gust 25 · RH 72% · PoP 33%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869532", "lat": 29.4169834, "lon": -98.4788143, "status": "NO PLAY", "away": "North Texas", "home": "UTSA", "kickoff": "Sat Dec 5 · 7:00 PM CT", "venue": "Alamodome", "location": "San Antonio, TX", "market": "O/U 53.5 · DraftKings", "model": "OVER edge 3.4 · projected total 56.9", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401934104", "lat": 32.8262075, "lon": -83.6522485, "status": "NO PLAY", "away": "North Dakota", "home": "Mercer", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Five Star Stadium at the Moye Complex", "location": "Macon, GA", "market": "O/U 57.5 · FanDuel (Odds API)", "model": "UNDER edge 2.7 · projected total 54.8", "weather": "69°F · wind 9 mph, gust 14 · RH 77% · PoP 15%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869533", "lat": 32.747778, "lon": -97.092778, "status": "NO PLAY", "away": "Texas Tech", "home": "Utah", "kickoff": "Fri Dec 4 · 7:00 PM CT", "venue": "AT&T Stadium", "location": "Arlington, TX", "market": "O/U 60.5 · DraftKings", "model": "UNDER edge 2.4 · projected total 58.1", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869545", "lat": 33.755578, "lon": -84.400881, "status": "NO PLAY", "away": "Texas", "home": "Georgia", "kickoff": "Sat Dec 5 · 3:00 PM CT", "venue": "Mercedes-Benz Stadium", "location": "Atlanta, GA", "market": "O/U 44.5 · DraftKings", "model": "OVER edge 1.9 · projected total 46.4", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869546", "lat": 32.4122471, "lon": -81.7849296, "status": "NO PLAY", "away": "Louisiana Tech", "home": "Georgia Southern", "kickoff": "Fri Dec 4 · 6:00 PM CT", "venue": "Allen E. Paulson Stadium", "location": "Statesboro, GA", "market": "O/U 51.5 · Bovada (Odds API)", "model": "OVER edge 1.8 · projected total 53.3", "weather": "71°F · wind 6 mph, gust 15 · RH 90% · PoP 52%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869542", "lat": 43.6028839, "lon": -116.1958882, "status": "NO PLAY", "away": "San Diego State", "home": "Boise State", "kickoff": "Fri Dec 4 · 7:00 PM CT", "venue": "Albertsons Stadium", "location": "Boise, ID", "market": "O/U 57.5 · DraftKings", "model": "UNDER edge 1.4 · projected total 56.1", "weather": "44°F · wind 2 mph, gust 6 · RH 73% · PoP 13%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401934103", "lat": 42.7911218, "lon": -96.9278427, "status": "NO PLAY", "away": "Northern Arizona", "home": "South Dakota", "kickoff": "Sat Dec 5 · 9:00 PM CT", "venue": "DakotaDome", "location": "Vermillion, SD", "market": "O/U 56.5 · FanDuel (Odds API)", "model": "OVER edge 1.2 · projected total 57.7", "weather": "Indoor / dome", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934105", "lat": 45.659048, "lon": -111.049547, "status": "NO PLAY", "away": "Harvard", "home": "Montana State", "kickoff": "Sat Dec 5 · 2:00 PM CT", "venue": "Bobcat Stadium", "location": "Bozeman, MT", "market": "O/U 55.5 · FanDuel (Odds API)", "model": "OVER edge 0.9 · projected total 56.4", "weather": "35°F · wind 1 mph, gust 2 · RH 73% · PoP 14%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869535", "lat": 37.3544305, "lon": -79.1750239, "status": "NO PLAY", "away": "Jacksonville State", "home": "Liberty", "kickoff": "Fri Dec 4 · 6:00 PM CT", "venue": "Williams Stadium (VA)", "location": "Lynchburg, VA", "market": "O/U 52.5 · DraftKings", "model": "UNDER edge 0.5 · projected total 52.0", "weather": "58°F · wind 7 mph, gust 17 · RH 92% · PoP 81%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869536", "lat": 42.34, "lon": -83.045556, "status": "NO PLAY", "away": "Toledo", "home": "Buffalo", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Ford Field", "location": "Detroit, MI", "market": "O/U 50.0 · BetOnline.ag (Odds API)", "model": "OVER edge 0.1 · projected total 50.1", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401858318", "lat": 35.225833, "lon": -80.852778, "status": "NO PLAY", "away": "Wake Forest", "home": "Miami", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Bank of America Stadium", "location": "Charlotte, NC", "market": "O/U 58.5 · DraftKings", "model": "UNDER edge 0.1 · projected total 58.4", "weather": "67°F · wind 14 mph, gust 23 · RH 78% · PoP 15%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869534", "lat": 39.760056, "lon": -86.163806, "status": "NO LINE", "away": "Indiana", "home": "UCLA", "kickoff": "Sat Dec 5 · 7:00 PM CT", "venue": "Lucas Oil Stadium", "location": "Indianapolis, IN", "market": "No current total", "model": "Not scored", "weather": "Indoor / dome", "reason": "No current market total is available.", "division": "FBS", "model_track": "GENERAL HGB"}];
+    const gamePoints = [{"game_id": "401934107", "lat": 44.3210182, "lon": -96.7801386, "status": "QUALIFIES", "away": "Weber State", "home": "South Dakota State", "kickoff": "Sat Dec 5 · 2:00 PM CT", "venue": "Dana J. Dykhouse Stadium", "location": "Brookings, SD", "market": "O/U 62.5 · FanDuel (Odds API)", "model": "UNDER edge 10.4 · projected total 52.1", "weather": "37°F · wind 10 mph, gust 21 · RH 56% · PoP 0%", "reason": "FCS-only HGB under edge ≥7.5 with a 56+ total; this screen was positive in each 2023-2025 walk-forward test season.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934106", "lat": 32.2191836, "lon": -98.2130634, "status": "QUALIFIES", "away": "Montana", "home": "Tarleton State", "kickoff": "Sat Dec 5 · 3:00 PM CT", "venue": "Memorial Stadium (Stephenville, TX)", "location": "Stephenville, TX", "market": "O/U 66.5 · FanDuel (Odds API)", "model": "UNDER edge 10.1 · projected total 56.4", "weather": "57°F · wind 7 mph, gust 15 · RH 51% · PoP 5%", "reason": "FCS-only HGB under edge ≥7.5 with a 56+ total; this screen was positive in each 2023-2025 walk-forward test season.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934108", "lat": 30.04313, "lon": -94.069963, "status": "NO PLAY", "away": "Austin Peay", "home": "Lamar", "kickoff": "Sat Dec 5 · 1:00 PM CT", "venue": "Provost Umphrey Stadium", "location": "Beaumont, TX", "market": "O/U 53.5 · FanDuel (Odds API)", "model": "OVER edge 9.0 · projected total 62.5", "weather": "67°F · wind 5 mph, gust 9 · RH 63% · PoP 15%", "reason": "FCS-only model points over; the FCS research track has not validated an over production strategy.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934109", "lat": 31.625719, "lon": -94.6444034, "status": "NO PLAY", "away": "Lehigh", "home": "Stephen F. Austin", "kickoff": "Sat Dec 5 · 1:00 PM CT", "venue": "Homer Bryce Stadium", "location": "Nacogdoches, TX", "market": "O/U 48.5 · FanDuel (Odds API)", "model": "OVER edge 8.2 · projected total 56.7", "weather": "63°F · wind 6 mph, gust 13 · RH 65% · PoP 8%", "reason": "FCS-only model points over; the FCS research track has not validated an over production strategy.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869532", "lat": 29.4169834, "lon": -98.4788143, "status": "NO PLAY", "away": "North Texas", "home": "UTSA", "kickoff": "Sat Dec 5 · 7:00 PM CT", "venue": "Alamodome", "location": "San Antonio, TX", "market": "O/U 53.5 · DraftKings", "model": "OVER edge 4.0 · projected total 57.5", "weather": "Indoor / dome", "reason": "Model points over, but overs did not validate as the production direction.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401872642", "lat": 30.0937874, "lon": -95.9960913, "status": "NO PLAY", "away": "Alabama A&M", "home": "Prairie View A&M", "kickoff": "Sat Dec 5 · 1:00 PM CT", "venue": "Panther Stadium", "location": "Prairie View, TX", "market": "O/U 49.5 · FanDuel (Odds API)", "model": "OVER edge 3.7 · projected total 53.2", "weather": "69°F · wind 6 mph, gust 9 · RH 66% · PoP 14%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869546", "lat": 32.4122471, "lon": -81.7849296, "status": "NO PLAY", "away": "Louisiana Tech", "home": "Georgia Southern", "kickoff": "Fri Dec 4 · 6:00 PM CT", "venue": "Allen E. Paulson Stadium", "location": "Statesboro, GA", "market": "O/U 51.5 · Bovada", "model": "OVER edge 2.9 · projected total 54.4", "weather": "71°F · wind 6 mph, gust 15 · RH 90% · PoP 52%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401934104", "lat": 32.8262075, "lon": -83.6522485, "status": "NO PLAY", "away": "North Dakota", "home": "Mercer", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Five Star Stadium at the Moye Complex", "location": "Macon, GA", "market": "O/U 57.5 · FanDuel (Odds API)", "model": "UNDER edge 2.7 · projected total 54.8", "weather": "69°F · wind 9 mph, gust 14 · RH 77% · PoP 15%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869533", "lat": 32.747778, "lon": -97.092778, "status": "NO PLAY", "away": "Texas Tech", "home": "Utah", "kickoff": "Fri Dec 4 · 7:00 PM CT", "venue": "AT&T Stadium", "location": "Arlington, TX", "market": "O/U 60.5 · DraftKings", "model": "UNDER edge 2.4 · projected total 58.1", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869542", "lat": 43.6028839, "lon": -116.1958882, "status": "NO PLAY", "away": "San Diego State", "home": "Boise State", "kickoff": "Fri Dec 4 · 7:00 PM CT", "venue": "Albertsons Stadium", "location": "Boise, ID", "market": "O/U 57.5 · DraftKings", "model": "UNDER edge 1.4 · projected total 56.1", "weather": "44°F · wind 2 mph, gust 6 · RH 73% · PoP 13%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401934103", "lat": 42.7911218, "lon": -96.9278427, "status": "NO PLAY", "away": "Northern Arizona", "home": "South Dakota", "kickoff": "Sat Dec 5 · 9:00 PM CT", "venue": "DakotaDome", "location": "Vermillion, SD", "market": "O/U 56.5 · FanDuel (Odds API)", "model": "OVER edge 1.2 · projected total 57.7", "weather": "Indoor / dome", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934105", "lat": 45.659048, "lon": -111.049547, "status": "NO PLAY", "away": "Harvard", "home": "Montana State", "kickoff": "Sat Dec 5 · 2:00 PM CT", "venue": "Bobcat Stadium", "location": "Bozeman, MT", "market": "O/U 55.5 · FanDuel (Odds API)", "model": "OVER edge 0.9 · projected total 56.4", "weather": "35°F · wind 1 mph, gust 2 · RH 73% · PoP 14%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869545", "lat": 33.755578, "lon": -84.400881, "status": "NO PLAY", "away": "Texas", "home": "Georgia", "kickoff": "Sat Dec 5 · 3:00 PM CT", "venue": "Mercedes-Benz Stadium", "location": "Atlanta, GA", "market": "O/U 44.5 · DraftKings", "model": "OVER edge 0.8 · projected total 45.3", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869536", "lat": 42.34, "lon": -83.045556, "status": "NO PLAY", "away": "Toledo", "home": "Buffalo", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Ford Field", "location": "Detroit, MI", "market": "O/U 49.0 · Bovada", "model": "OVER edge 0.6 · projected total 49.6", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869535", "lat": 37.3544305, "lon": -79.1750239, "status": "NO PLAY", "away": "Jacksonville State", "home": "Liberty", "kickoff": "Fri Dec 4 · 6:00 PM CT", "venue": "Williams Stadium (VA)", "location": "Lynchburg, VA", "market": "O/U 52.5 · DraftKings", "model": "UNDER edge 0.5 · projected total 52.0", "weather": "58°F · wind 7 mph, gust 17 · RH 92% · PoP 81%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869534", "lat": 39.760056, "lon": -86.163806, "status": "NO PLAY", "away": "Indiana", "home": "UCLA", "kickoff": "Sat Dec 5 · 7:00 PM CT", "venue": "Lucas Oil Stadium", "location": "Indianapolis, IN", "market": "O/U 39.5 · Bovada", "model": "UNDER edge 0.4 · projected total 39.1", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401934110", "lat": 41.1092964, "lon": -80.6501885, "status": "NO PLAY", "away": "Tennessee Tech", "home": "Youngstown State", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Stambaugh Stadium", "location": "Youngstown, OH", "market": "O/U 61.5 · FanDuel (Odds API)", "model": "OVER edge 0.3 · projected total 61.8", "weather": "49°F · wind 15 mph, gust 25 · RH 73% · PoP 26%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401858318", "lat": 35.225833, "lon": -80.852778, "status": "NO PLAY", "away": "Wake Forest", "home": "Miami", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Bank of America Stadium", "location": "Charlotte, NC", "market": "O/U 58.5 · DraftKings", "model": "UNDER edge 0.1 · projected total 58.4", "weather": "67°F · wind 14 mph, gust 23 · RH 78% · PoP 15%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}];
     const statusColors = { 'QUALIFIES':'#22c55e', 'LEAN':'#8b5cf6', 'WATCH':'#f59e0b', 'NO PLAY':'#ef4444', 'NO LINE':'#64748b' };
 
     function escapeHtml(value) {
