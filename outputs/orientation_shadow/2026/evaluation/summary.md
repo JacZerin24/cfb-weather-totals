@@ -4,26 +4,26 @@
 
 Protocol: `orientation-eval-2026.3`  
 Challenger: `orientation-crosswind-hgb-v0.1`  
-Graded paired orientation-ready games: **624**
+Graded paired orientation-ready games: **685**
 
 ## Primary paired model metric
 
-- Baseline MAE: **12.545** points
-- Challenger MAE: **12.370** points
-- Challenger minus baseline MAE: **-0.175** points (negative is better)
-- 95% paired bootstrap interval: **[-0.296, -0.049]**
+- Baseline MAE: **12.521** points
+- Challenger MAE: **12.360** points
+- Challenger minus baseline MAE: **-0.161** points (negative is better)
+- 95% paired bootstrap interval: **[-0.281, -0.039]**
 
 ## Decision-support diagnostics
 
-- Status disagreements: **36**
-- Qualifier disagreements: **18**
-- Scorable status migrations: **36**
-- Status-migration accuracy: **0.500**
+- Status disagreements: **39**
+- Qualifier disagreements: **19**
+- Scorable status migrations: **39**
+- Status-migration accuracy: **0.513**
 
 ## Qualifier economics (supporting evidence)
 
-- Baseline: 4-7-0, ROI -0.306, avg CLV +0.250
-- Challenger: 6-17-0, ROI -0.502, avg CLV +0.636
+- Baseline: 4-9-0, ROI -0.413, avg CLV -0.083
+- Challenger: 6-20-0, ROI -0.559, avg CLV +0.521
 
 ## Interpretation guardrail
 
