@@ -1,20 +1,20 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
-401934107,Weber State,South Dakota State,2026-12-05 20:00:00+00:00,Dana J. Dykhouse Stadium,False,ok,FSD,38.0,33.0,82.0,8.055453644,14.960128196000001,13.0,,,No meaningful precipitation signal
-401934106,Montana,Tarleton State,2026-12-05 21:00:00+00:00,"Memorial Stadium (Stephenville, TX)",False,ok,FWD,68.0,60.0,76.0,9.206232736,20.714023656,36.0,0.04,0.0,Measurable precipitation forecast
-401934109,Lehigh,Stephen F. Austin,2026-12-05 19:00:00+00:00,Homer Bryce Stadium,False,ok,SHV,73.0,68.0,84.0,8.055453644,14.960128196000001,33.0,0.05,0.0,Measurable precipitation forecast
-401934108,Austin Peay,Lamar,2026-12-05 19:00:00+00:00,Provost Umphrey Stadium,False,ok,LCH,75.0,70.0,84.0,8.055453644,13.809349104,38.0,0.04,0.0,Measurable precipitation forecast
-401869532,North Texas,UTSA,2026-12-06 01:00:00+00:00,Alamodome,True,indoor,,,,,,,,,,Indoor/dome game
-401869533,Texas Tech,Utah,2026-12-05 01:00:00+00:00,AT&T Stadium,True,indoor,,,,,,,,,,Indoor/dome game
-401869546,Louisiana Tech,Georgia Southern,2026-12-05 00:00:00+00:00,Allen E. Paulson Stadium,False,ok,CHS,71.0,69.0,93.0,4.603116368,11.50779092,37.0,0.02,0.0,Measurable precipitation forecast
-401934105,Harvard,Montana State,2026-12-05 20:00:00+00:00,Bobcat Stadium,False,ok,TFX,32.0,27.0,80.0,2.301558184,3.452337276,17.0,0.0,0.0,No meaningful precipitation signal
-401934104,North Dakota,Mercer,2026-12-05 17:00:00+00:00,Five Star Stadium at the Moye Complex,False,ok,FFC,71.0,66.0,82.0,4.603116368,10.357011828,3.0,0.0,0.0,No meaningful precipitation signal
-401872642,Alabama A&M,Prairie View A&M,2026-12-05 19:00:00+00:00,Panther Stadium,False,ok,HGX,77.0,70.0,79.0,11.50779092,19.563244564,46.0,0.04,0.0,Measurable precipitation forecast
-401934110,Tennessee Tech,Youngstown State,2026-12-05 17:00:00+00:00,Stambaugh Stadium,False,ok,CLE,54.0,46.0,76.0,9.206232736,18.412465472,21.0,0.0,0.0,No meaningful precipitation signal
-401869542,San Diego State,Boise State,2026-12-05 01:00:00+00:00,Albertsons Stadium,False,ok,BOI,45.0,39.0,82.0,9.206232736,20.714023656,28.0,0.0,0.0,Low precipitation chance
-401869545,Texas,Georgia,2026-12-05 21:00:00+00:00,Mercedes-Benz Stadium,True,indoor,,,,,,,,,,Indoor/dome game
-401874049,North Dakota State,New Mexico,2026-12-05 02:00:00+00:00,University Stadium (NM),False,ok,ABQ,46.0,38.0,73.0,1.150779092,1.150779092,4.0,0.0,0.0,No meaningful precipitation signal
-401858318,Wake Forest,Miami,2026-12-05 17:00:00+00:00,Bank of America Stadium,False,ok,GSP,69.0,64.0,83.0,4.603116368,10.357011828,0.0,0.0,0.0,No meaningful precipitation signal
+401934107,Weber State,South Dakota State,2026-12-05 20:00:00+00:00,Dana J. Dykhouse Stadium,False,ok,FSD,39.0,35.0,85.0,6.904674552,13.809349104,23.0,,,No meaningful precipitation signal
 401934103,Northern Arizona,South Dakota,2026-12-06 03:00:00+00:00,DakotaDome,True,indoor,,,,,,,,,,Indoor/dome game
+401934109,Lehigh,Stephen F. Austin,2026-12-05 19:00:00+00:00,Homer Bryce Stadium,False,ok,SHV,74.0,73.0,97.0,8.055453644,16.110907288,72.0,0.13,0.0,Measurable precipitation forecast
+401934105,Harvard,Montana State,2026-12-05 20:00:00+00:00,Bobcat Stadium,False,ok,TFX,29.0,25.0,86.0,3.452337276,5.75389546,36.0,0.01,0.1,Snow/wintry precipitation possible
+401934108,Austin Peay,Lamar,2026-12-05 19:00:00+00:00,Provost Umphrey Stadium,False,ok,LCH,77.0,73.0,88.0,10.357011828,17.26168638,46.0,0.02,0.0,Measurable precipitation forecast
+401869532,North Texas,UTSA,2026-12-06 01:00:00+00:00,Alamodome,True,indoor,,,,,,,,,,Indoor/dome game
+401934106,Montana,Tarleton State,2026-12-05 21:00:00+00:00,"Memorial Stadium (Stephenville, TX)",False,ok,FWD,74.0,67.0,79.0,10.357011828,21.864802748000002,64.0,0.07,0.0,Measurable precipitation forecast
+401934110,Tennessee Tech,Youngstown State,2026-12-05 17:00:00+00:00,Stambaugh Stadium,False,ok,CLE,56.0,48.0,76.0,9.206232736,18.412465472,21.0,0.0,0.0,No meaningful precipitation signal
+401934104,North Dakota,Mercer,2026-12-05 17:00:00+00:00,Five Star Stadium at the Moye Complex,False,ok,FFC,72.0,68.0,87.0,5.75389546,10.357011828,9.0,0.0,0.0,No meaningful precipitation signal
+401869533,Texas Tech,Utah,2026-12-05 01:00:00+00:00,AT&T Stadium,True,indoor,,,,,,,,,,Indoor/dome game
+401869546,Louisiana Tech,Georgia Southern,2026-12-05 00:00:00+00:00,Allen E. Paulson Stadium,False,ok,CHS,69.0,69.0,100.0,3.452337276,10.357011828,35.0,0.01,0.0,Low precipitation chance
+401872642,Alabama A&M,Prairie View A&M,2026-12-05 19:00:00+00:00,Panther Stadium,False,ok,HGX,79.0,73.0,82.0,13.809349104,19.563244564,77.0,0.02,0.0,Measurable precipitation forecast
+401869542,San Diego State,Boise State,2026-12-05 01:00:00+00:00,Albertsons Stadium,False,ok,BOI,44.0,37.0,76.0,11.50779092,24.166360932000003,8.0,0.0,0.0,No meaningful precipitation signal
+401869545,Texas,Georgia,2026-12-05 21:00:00+00:00,Mercedes-Benz Stadium,True,indoor,,,,,,,,,,Indoor/dome game
+401869535,Jacksonville State,Liberty,2026-12-04 23:00:00+00:00,Williams Stadium (VA),False,ok,RNK,60.0,55.0,85.0,5.75389546,13.809349104,72.0,0.1,0.0,Measurable precipitation forecast
+401874049,North Dakota State,New Mexico,2026-12-05 02:00:00+00:00,University Stadium (NM),False,ok,ABQ,47.0,38.0,71.0,2.301558184,3.452337276,3.0,0.0,0.0,No meaningful precipitation signal
 401869536,Toledo,Buffalo,2026-12-05 17:00:00+00:00,Ford Field,True,indoor,,,,,,,,,,Indoor/dome game
-401869535,Jacksonville State,Liberty,2026-12-04 23:00:00+00:00,Williams Stadium (VA),False,ok,RNK,60.0,57.0,88.0,6.904674552,16.110907288,79.0,,,Precipitation possible
+401858318,Wake Forest,Miami,2026-12-05 17:00:00+00:00,Bank of America Stadium,False,ok,GSP,70.0,64.0,82.0,3.452337276,9.206232736,1.0,0.0,0.0,No meaningful precipitation signal
 401869534,Indiana,UCLA,2026-12-06 01:00:00+00:00,Lucas Oil Stadium,True,indoor,,,,,,,,,,Indoor/dome game
