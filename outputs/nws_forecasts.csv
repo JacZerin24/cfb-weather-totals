@@ -1,8 +1,8 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
 401934103,Northern Arizona,South Dakota,2026-12-06 03:00:00+00:00,DakotaDome,True,indoor,,,,,,,,,,Indoor/dome game
 401934109,Lehigh,Stephen F. Austin,2026-12-05 19:00:00+00:00,Homer Bryce Stadium,False,ok,SHV,74.0,73.0,97.0,9.206232736,17.26168638,91.0,0.08,0.0,Measurable precipitation forecast
-401934108,Austin Peay,Lamar,2026-12-05 19:00:00+00:00,Provost Umphrey Stadium,False,ok,LCH,77.0,74.0,90.0,10.357011828,18.412465472,82.0,0.1,0.0,Measurable precipitation forecast
 401934105,Harvard,Montana State,2026-12-05 20:00:00+00:00,Bobcat Stadium,False,ok,TFX,27.0,26.0,96.0,3.452337276,5.75389546,77.0,0.04,0.5,Snow/wintry precipitation possible
+401934108,Austin Peay,Lamar,2026-12-05 19:00:00+00:00,Provost Umphrey Stadium,False,ok,LCH,77.0,75.0,94.0,11.50779092,19.563244564,86.0,0.04,0.0,Measurable precipitation forecast
 401934106,Montana,Tarleton State,2026-12-05 21:00:00+00:00,"Memorial Stadium (Stephenville, TX)",False,ok,FWD,74.0,68.0,82.0,11.50779092,24.166360932000003,53.0,0.1,0.0,Measurable precipitation forecast
 401869532,North Texas,UTSA,2026-12-06 01:00:00+00:00,Alamodome,True,indoor,,,,,,,,,,Indoor/dome game
 401934107,Weber State,South Dakota State,2026-12-05 20:00:00+00:00,Dana J. Dykhouse Stadium,False,ok,FSD,39.0,39.0,100.0,5.75389546,12.658570012,30.0,0.0,0.0,Low precipitation chance
