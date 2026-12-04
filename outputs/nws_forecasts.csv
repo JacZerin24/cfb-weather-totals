@@ -5,12 +5,12 @@ game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_of
 401934108,Austin Peay,Lamar,2026-12-05 19:00:00+00:00,Provost Umphrey Stadium,False,ok,LCH,77.0,74.0,90.0,10.357011828,19.563244564,36.0,0.01,0.0,Low precipitation chance
 401934109,Lehigh,Stephen F. Austin,2026-12-05 19:00:00+00:00,Homer Bryce Stadium,False,ok,SHV,75.0,75.0,100.0,10.357011828,18.412465472,40.0,0.030000000000000002,0.0,Measurable precipitation forecast
 401869532,North Texas,UTSA,2026-12-06 01:00:00+00:00,Alamodome,True,indoor,,,,,,,,,,Indoor/dome game
-401869535,Jacksonville State,Liberty,2026-12-04 23:00:00+00:00,Williams Stadium (VA),False,ok,RNK,58.0,55.0,87.0,4.603116368,12.658570012,49.0,0.16999999999999998,0.0,Measurable precipitation forecast
 401869533,Texas Tech,Utah,2026-12-05 01:00:00+00:00,AT&T Stadium,True,indoor,,,,,,,,,,Indoor/dome game
 401869546,Louisiana Tech,Georgia Southern,2026-12-05 00:00:00+00:00,Allen E. Paulson Stadium,False,ok,CHS,69.0,69.0,100.0,3.452337276,10.357011828,51.0,0.01,0.0,Precipitation possible
 401934107,Weber State,South Dakota State,2026-12-05 20:00:00+00:00,Dana J. Dykhouse Stadium,False,ok,FSD,41.0,41.0,100.0,5.75389546,12.658570012,27.0,0.01,0.0,Low precipitation chance
 401934104,North Dakota,Mercer,2026-12-05 17:00:00+00:00,Five Star Stadium at the Moye Complex,False,ok,FFC,74.0,70.0,88.0,4.603116368,10.357011828,1.0,0.0,0.0,No meaningful precipitation signal
 401869534,UCLA,Indiana,2026-12-06 01:00:00+00:00,Lucas Oil Stadium,True,indoor,,,,,,,,,,Indoor/dome game
+401869535,Jacksonville State,Liberty,2026-12-04 23:00:00+00:00,Williams Stadium (VA),False,ok,RNK,58.0,55.0,87.0,4.603116368,12.658570012,49.0,0.13,0.0,Measurable precipitation forecast
 401872642,Alabama A&M,Prairie View A&M,2026-12-05 19:00:00+00:00,Panther Stadium,False,ok,HGX,79.0,73.0,82.0,14.960128196000001,25.317140024,69.0,0.01,0.0,Precipitation possible
 401869545,Texas,Georgia,2026-12-05 21:00:00+00:00,Mercedes-Benz Stadium,True,indoor,,,,,,,,,,Indoor/dome game
 401934110,Tennessee Tech,Youngstown State,2026-12-05 17:00:00+00:00,Stambaugh Stadium,False,ok,CLE,60.0,52.0,75.0,8.055453644,14.960128196000001,21.0,0.0,0.0,No meaningful precipitation signal
