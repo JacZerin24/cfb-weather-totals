@@ -414,7 +414,7 @@
     "office": "BMX"
   },
   "32.4122,-81.7849": {
-    "checked_at": "2026-11-04T20:49:18.405830+00:00",
+    "checked_at": "2026-12-04T22:03:26.222729+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/CHS/20,53/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/CHS/20,53/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/CHS/20,53",
