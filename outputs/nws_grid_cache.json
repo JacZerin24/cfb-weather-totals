@@ -171,7 +171,7 @@
     "office": "LIX"
   },
   "30.0431,-94.0700": {
-    "checked_at": "2026-11-04T18:40:08.375751+00:00",
+    "checked_at": "2026-12-04T19:46:28.256832+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/LCH/27,86/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/LCH/27,86/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/LCH/27,86",
@@ -369,7 +369,7 @@
     "office": "JAN"
   },
   "32.2192,-98.2131": {
-    "checked_at": "2026-11-04T18:40:10.261181+00:00",
+    "checked_at": "2026-12-04T19:46:28.837772+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/FWD/36,80/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/FWD/36,80/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/FWD/36,80",
