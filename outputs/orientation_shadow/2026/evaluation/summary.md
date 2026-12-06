@@ -4,14 +4,14 @@
 
 Protocol: `orientation-eval-2026.3`  
 Challenger: `orientation-crosswind-hgb-v0.1`  
-Graded paired orientation-ready games: **685**
+Graded paired orientation-ready games: **689**
 
 ## Primary paired model metric
 
-- Baseline MAE: **12.521** points
-- Challenger MAE: **12.360** points
-- Challenger minus baseline MAE: **-0.161** points (negative is better)
-- 95% paired bootstrap interval: **[-0.281, -0.039]**
+- Baseline MAE: **12.523** points
+- Challenger MAE: **12.357** points
+- Challenger minus baseline MAE: **-0.167** points (negative is better)
+- 95% paired bootstrap interval: **[-0.285, -0.046]**
 
 ## Decision-support diagnostics
 

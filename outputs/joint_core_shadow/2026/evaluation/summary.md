@@ -5,14 +5,14 @@
 Protocol: `joint-core-eval-2026.2`  
 Challenger: `joint-core-weather-context-hgb-v0.1`  
 Prospective signal: **PROSPECTIVE_MAE_FAVORABLE_UNCERTAIN**  
-Graded paired joint-core-ready games: **648**
+Graded paired joint-core-ready games: **652**
 
 ## Primary paired model metric
 
-- Baseline MAE: **12.559** points
-- Challenger MAE: **12.447** points
-- Challenger minus baseline MAE: **-0.112** points (negative is better)
-- 95% paired bootstrap interval: **[-0.252, +0.029]**
+- Baseline MAE: **12.562** points
+- Challenger MAE: **12.441** points
+- Challenger minus baseline MAE: **-0.121** points (negative is better)
+- 95% paired bootstrap interval: **[-0.265, +0.021]**
 
 ## Decision-support diagnostics
 
