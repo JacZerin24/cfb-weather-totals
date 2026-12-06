@@ -1799,6 +1799,15 @@
     "grid_y": 58,
     "office": "CTP"
   },
+  "40.8136,-74.0744": {
+    "checked_at": "2026-12-06T17:59:13.028672+00:00",
+    "forecast_hourly_url": "https://api.weather.gov/gridpoints/OKX/30,46/forecast/hourly",
+    "forecast_url": "https://api.weather.gov/gridpoints/OKX/30,46/forecast",
+    "grid_data_url": "https://api.weather.gov/gridpoints/OKX/30,46",
+    "grid_x": 30,
+    "grid_y": 46,
+    "office": "OKX"
+  },
   "40.8163,-73.5895": {
     "checked_at": "2026-10-22T15:19:01.728829+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/OKX/47,49/forecast/hourly",

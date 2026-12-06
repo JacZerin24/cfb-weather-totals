@@ -81,16 +81,16 @@
         <p>Current totals are scored with division-aware research tracks: the existing CFB HGB workflow plus a dedicated FCS-vs-FCS HGB model. Outdoor weather comes from the National Weather Service forecast grid at the game venue and kickoff time.</p>
       </div>
       <div class="hero-card hero-side">
-        <div><span class="eyebrow">Slate</span><br><strong>2026 · Week 14</strong></div>
-        <div><span class="eyebrow">Updated</span><br><strong>Dec 5, 2026 · 10:26 AM CT</strong></div>
+        <div><span class="eyebrow">Slate</span><br><strong>2026 · Week 15</strong></div>
+        <div><span class="eyebrow">Updated</span><br><strong>Dec 6, 2026 · 11:59 AM CT</strong></div>
         <div><span class="eyebrow">Mode</span><br><strong>Research / paper tracking</strong></div>
       </div>
     </div>
     <div class="metrics">
-      <div class="metric"><div class="label">Games scheduled</div><div class="value">14</div></div>
-      <div class="metric"><div class="label">Current totals</div><div class="value">14</div></div>
+      <div class="metric"><div class="label">Games scheduled</div><div class="value">5</div></div>
+      <div class="metric"><div class="label">Current totals</div><div class="value">1</div></div>
       <div class="metric"><div class="label">Qualifying targets</div><div class="value">0</div></div>
-      <div class="metric"><div class="label">NWS-ready outdoor</div><div class="value">9</div></div>
+      <div class="metric"><div class="label">NWS-ready outdoor</div><div class="value">1</div></div>
     </div>
   </header>
   <nav><div class="shell"><a href="#map">Week map</a><a href="#targets">Targets</a><a href="#bankroll">Bankroll plan</a><a href="#card">2-leg card</a><a href="#board">Full board</a><a href="research.html">Historical research →</a><a href="fcs-research.html">FCS research →</a></div></nav>
@@ -98,7 +98,7 @@
     <section id="map">
       <div class="section-head"><div><div class="eyebrow">Geographic slate overview</div><h2>Weekly status map</h2></div><p>Every scheduled game stays visible, including games without a current total.</p></div>
       <div class="map-panel">
-        <div class="map-toolbar"><div class="division-filters" id="divisionFilters"><button type="button" class="division-filter active" data-division="ALL">All <strong>14</strong></button><button type="button" class="division-filter" data-division="FBS">FBS <strong>5</strong></button><button type="button" class="division-filter" data-division="FCS">FCS <strong>9</strong></button><button type="button" class="division-filter" data-division="OTHER">Other <strong>0</strong></button></div><div class="map-filters"><button type="button" class="map-filter active" data-map-status="ALL"><span class="map-dot all-dot"></span>All <strong>14</strong></button><button type="button" class="map-filter" data-map-status="QUALIFIES"><span class="map-dot" style="background:#22c55e"></span>QUALIFIES <strong>0</strong></button><button type="button" class="map-filter" data-map-status="LEAN"><span class="map-dot" style="background:#8b5cf6"></span>LEAN <strong>1</strong></button><button type="button" class="map-filter" data-map-status="WATCH"><span class="map-dot" style="background:#f59e0b"></span>WATCH <strong>0</strong></button><button type="button" class="map-filter" data-map-status="NO PLAY"><span class="map-dot" style="background:#ef4444"></span>NO PLAY <strong>13</strong></button><button type="button" class="map-filter" data-map-status="NO LINE"><span class="map-dot" style="background:#64748b"></span>NO LINE <strong>0</strong></button></div><div class="map-count" id="mapCount">Showing 14 mapped games</div></div>
+        <div class="map-toolbar"><div class="division-filters" id="divisionFilters"><button type="button" class="division-filter active" data-division="ALL">All <strong>5</strong></button><button type="button" class="division-filter" data-division="FBS">FBS <strong>1</strong></button><button type="button" class="division-filter" data-division="FCS">FCS <strong>4</strong></button><button type="button" class="division-filter" data-division="OTHER">Other <strong>0</strong></button></div><div class="map-filters"><button type="button" class="map-filter active" data-map-status="ALL"><span class="map-dot all-dot"></span>All <strong>5</strong></button><button type="button" class="map-filter" data-map-status="QUALIFIES"><span class="map-dot" style="background:#22c55e"></span>QUALIFIES <strong>0</strong></button><button type="button" class="map-filter" data-map-status="LEAN"><span class="map-dot" style="background:#8b5cf6"></span>LEAN <strong>0</strong></button><button type="button" class="map-filter" data-map-status="WATCH"><span class="map-dot" style="background:#f59e0b"></span>WATCH <strong>0</strong></button><button type="button" class="map-filter" data-map-status="NO PLAY"><span class="map-dot" style="background:#ef4444"></span>NO PLAY <strong>1</strong></button><button type="button" class="map-filter" data-map-status="NO LINE"><span class="map-dot" style="background:#64748b"></span>NO LINE <strong>4</strong></button></div><div class="map-count" id="mapCount">Showing 5 mapped games</div></div>
         <div id="weekMap" role="region" aria-label="Interactive map of this week's college football games by model status"></div>
         <div class="map-note">Marker colors: green qualifies · purple lean · amber watch · red no play · gray no line. Every scheduled game currently has usable venue coordinates.</div>
       </div>
@@ -163,130 +163,49 @@
       <div class="panel">
         <div class="toolbar"><input id="search" type="search" placeholder="Search matchup, weather, reason…"><select id="divisionFilter"><option value="ALL">All divisions</option><option value="FBS">FBS vs FBS</option><option value="FCS">FCS vs FCS</option><option value="OTHER">Other / cross-division</option></select><select id="statusFilter"><option value="ALL">All statuses</option><option>QUALIFIES</option><option>LEAN</option><option>WATCH</option><option>NO PLAY</option><option>NO LINE</option></select></div>
         <div class="table-wrap"><table><thead><tr><th>Status</th><th>Game</th><th>Market</th><th>NWS kickoff forecast</th><th>Model</th><th>Why</th></tr></thead><tbody id="boardBody">
-          <tr data-status="LEAN" data-division="FCS">
-            <td><span class="badge lean">LEAN</span></td>
-            <td><strong>Montana @ Tarleton State</strong><br><span class="small">Sat Dec 5 · 3:00 PM CT</span></td>
-            <td>O/U 68.5 · DraftKings · 1 providers</td>
-            <td>77°F · wind 13 mph, gust 28 · RH 74% · PoP 48%</td>
-            <td>UNDER edge 6.0 · projected total 62.5<br><span class="small">5.0+ model edge; refinement: total≥60 + wind≥10; FCS-only HGB; FCS 56+ total</span></td>
-            <td>FCS-only HGB points under with a 5.0+ edge and 56+ total, but it does not meet the 7.5-point qualifying edge.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FCS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Lehigh @ Stephen F. Austin</strong><br><span class="small">Sat Dec 5 · 1:00 PM CT</span></td>
-            <td>O/U 50.5 · DraftKings · 1 providers</td>
-            <td>75°F · wind 10 mph, gust 18 · RH 90% · PoP 79%</td>
-            <td>OVER edge 8.7 · projected total 59.2<br><span class="small">5.0+ model edge; FCS-only HGB</span></td>
-            <td>FCS-only model points over; the FCS research track has not validated an over production strategy.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FCS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Austin Peay @ Lamar</strong><br><span class="small">Sat Dec 5 · 1:00 PM CT</span></td>
-            <td>O/U 55.5 · DraftKings · 1 providers</td>
-            <td>77°F · wind 12 mph, gust 20 · RH 88% · PoP 17%</td>
-            <td>OVER edge 7.8 · projected total 63.3<br><span class="small">5.0+ model edge; FCS-only HGB</span></td>
-            <td>FCS-only model points over; the FCS research track has not validated an over production strategy.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FCS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Harvard @ Montana State</strong><br><span class="small">Sat Dec 5 · 2:00 PM CT</span></td>
-            <td>O/U 54.5 · DraftKings · 1 providers</td>
-            <td>28°F · wind 7 mph, gust 13 · RH 98% · PoP 43%</td>
-            <td>OVER edge 4.0 · projected total 58.5<br><span class="small">FCS-only HGB</span></td>
-            <td>FCS-only model does not meet the conservative under-edge screen.</td>
-          </tr>
-        
           <tr data-status="NO PLAY" data-division="FBS">
             <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>North Texas @ UTSA</strong><br><span class="small">Sat Dec 5 · 7:00 PM CT</span></td>
-            <td>O/U 57.5 · DraftKings · 2 providers</td>
-            <td>Indoor / dome</td>
-            <td>OVER edge 3.8 · projected total 61.3</td>
-            <td>Model points over, but overs did not validate as the production direction.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FCS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>North Dakota @ Mercer</strong><br><span class="small">Sat Dec 5 · 11:00 AM CT</span></td>
-            <td>O/U 54.5 · DraftKings · 1 providers</td>
-            <td>74°F · wind 5 mph, gust 10 · RH 86% · PoP 1%</td>
-            <td>UNDER edge 2.3 · projected total 52.2<br><span class="small">FCS-only HGB</span></td>
-            <td>FCS-only model does not meet the conservative under-edge screen.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FCS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Tennessee Tech @ Youngstown State</strong><br><span class="small">Sat Dec 5 · 11:00 AM CT</span></td>
-            <td>O/U 62.5 · DraftKings · 1 providers</td>
-            <td>60°F · wind 5 mph, gust 10 · RH 78% · PoP 5%</td>
-            <td>OVER edge 2.2 · projected total 64.7<br><span class="small">FCS-only HGB; FCS 56+ total</span></td>
-            <td>FCS-only model does not meet the conservative under-edge screen.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FCS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Alabama A&amp;M @ Prairie View A&amp;M</strong><br><span class="small">Sat Dec 5 · 1:00 PM CT</span></td>
-            <td>O/U 48.5 · DraftKings · 1 providers</td>
-            <td>80°F · wind 16 mph, gust 26 · RH 79% · PoP 57%</td>
-            <td>UNDER edge 1.5 · projected total 47.0<br><span class="small">FCS-only HGB</span></td>
-            <td>FCS-only model does not meet the conservative under-edge screen.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FCS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Northern Arizona @ South Dakota</strong><br><span class="small">Sat Dec 5 · 9:00 PM CT</span></td>
-            <td>O/U 60.5 · DraftKings · 1 providers</td>
-            <td>Indoor / dome</td>
-            <td>OVER edge 1.4 · projected total 61.9<br><span class="small">FCS-only HGB; FCS 56+ total</span></td>
-            <td>FCS-only model does not meet the conservative under-edge screen.</td>
-          </tr>
-        
-          <tr data-status="NO PLAY" data-division="FBS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>UCLA @ Indiana</strong><br><span class="small">Sat Dec 5 · 7:00 PM CT</span></td>
-            <td>O/U 38.5 · DraftKings · 2 providers</td>
-            <td>Indoor / dome</td>
-            <td>UNDER edge 1.0 · projected total 37.5</td>
+            <td><strong>Navy @ Army</strong><br><span class="small">Sat Dec 12 · 2:00 PM CT</span></td>
+            <td>O/U 38.5 · DraftKings · 1 providers</td>
+            <td>51°F · wind 9 mph, gust 16 · RH 48% · PoP 0%</td>
+            <td>UNDER edge 2.6 · projected total 35.9</td>
             <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
           </tr>
         
-          <tr data-status="NO PLAY" data-division="FCS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Weber State @ South Dakota State</strong><br><span class="small">Sat Dec 5 · 2:00 PM CT</span></td>
-            <td>O/U 61.5 · DraftKings · 1 providers</td>
-            <td>41°F · wind 6 mph, gust 14 · RH 100% · PoP 86%</td>
-            <td>UNDER edge 1.0 · projected total 60.5<br><span class="small">refinement: total≥60 + RH≥80%; FCS-only HGB; FCS 56+ total</span></td>
-            <td>FCS-only model does not meet the conservative under-edge screen.</td>
+          <tr data-status="NO LINE" data-division="FCS">
+            <td><span class="badge no-line">NO LINE</span></td>
+            <td><strong>Mercer @ Montana State</strong><br><span class="small">Fri Dec 11 · 8:00 PM CT</span></td>
+            <td>No current total</td>
+            <td>NWS scoring waits until a current market total is available.</td>
+            <td>Not scored<br><span class="small">FCS-only HGB</span></td>
+            <td>No current FCS market total is available.</td>
           </tr>
         
-          <tr data-status="NO PLAY" data-division="FBS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Texas @ Georgia</strong><br><span class="small">Sat Dec 5 · 3:00 PM CT</span></td>
-            <td>O/U 43.5 · DraftKings · 2 providers</td>
-            <td>Indoor / dome</td>
-            <td>OVER edge 0.8 · projected total 44.3</td>
-            <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
+          <tr data-status="NO LINE" data-division="FCS">
+            <td><span class="badge no-line">NO LINE</span></td>
+            <td><strong>Youngstown State @ South Dakota State</strong><br><span class="small">Sat Dec 12 · 11:00 AM CT</span></td>
+            <td>No current total</td>
+            <td>NWS scoring waits until a current market total is available.</td>
+            <td>Not scored<br><span class="small">FCS-only HGB</span></td>
+            <td>No current FCS market total is available.</td>
           </tr>
         
-          <tr data-status="NO PLAY" data-division="FBS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Toledo @ Buffalo</strong><br><span class="small">Sat Dec 5 · 11:00 AM CT</span></td>
-            <td>O/U 48.5 · DraftKings · 2 providers</td>
-            <td>Indoor / dome</td>
-            <td>OVER edge 0.5 · projected total 49.0</td>
-            <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
+          <tr data-status="NO LINE" data-division="FCS">
+            <td><span class="badge no-line">NO LINE</span></td>
+            <td><strong>Austin Peay @ Stephen F. Austin</strong><br><span class="small">Sat Dec 12 · 2:00 PM CT</span></td>
+            <td>No current total</td>
+            <td>NWS scoring waits until a current market total is available.</td>
+            <td>Not scored<br><span class="small">FCS-only HGB</span></td>
+            <td>No current FCS market total is available.</td>
           </tr>
         
-          <tr data-status="NO PLAY" data-division="FBS">
-            <td><span class="badge no-play">NO PLAY</span></td>
-            <td><strong>Wake Forest @ Miami</strong><br><span class="small">Sat Dec 5 · 11:00 AM CT</span></td>
-            <td>O/U 58.5 · DraftKings · 2 providers</td>
-            <td>73°F · wind 5 mph, gust 10 · RH 82% · PoP 1%</td>
-            <td>OVER edge 0.4 · projected total 58.9</td>
-            <td>Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.</td>
+          <tr data-status="NO LINE" data-division="FCS">
+            <td><span class="badge no-line">NO LINE</span></td>
+            <td><strong>South Dakota @ Tarleton State</strong><br><span class="small">Sat Dec 12 · 6:45 PM CT</span></td>
+            <td>No current total</td>
+            <td>NWS scoring waits until a current market total is available.</td>
+            <td>Not scored<br><span class="small">FCS-only HGB</span></td>
+            <td>No current FCS market total is available.</td>
           </tr>
         </tbody></table></div>
       </div>
@@ -295,7 +214,7 @@
   <footer class="shell">Historical results do not guarantee future outcomes. The production board remains in paper-tracking mode while live 2026 forecasts and market totals are accumulated and compared with closing lines/results.</footer>
   <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
-    const gamePoints = [{"game_id": "401934106", "lat": 32.2191836, "lon": -98.2130634, "status": "LEAN", "away": "Montana", "home": "Tarleton State", "kickoff": "Sat Dec 5 · 3:00 PM CT", "venue": "Memorial Stadium (Stephenville, TX)", "location": "Stephenville, TX", "market": "O/U 68.5 · DraftKings", "model": "UNDER edge 6.0 · projected total 62.5", "weather": "77°F · wind 13 mph, gust 28 · RH 74% · PoP 48%", "reason": "FCS-only HGB points under with a 5.0+ edge and 56+ total, but it does not meet the 7.5-point qualifying edge.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934109", "lat": 31.625719, "lon": -94.6444034, "status": "NO PLAY", "away": "Lehigh", "home": "Stephen F. Austin", "kickoff": "Sat Dec 5 · 1:00 PM CT", "venue": "Homer Bryce Stadium", "location": "Nacogdoches, TX", "market": "O/U 50.5 · DraftKings", "model": "OVER edge 8.7 · projected total 59.2", "weather": "75°F · wind 10 mph, gust 18 · RH 90% · PoP 79%", "reason": "FCS-only model points over; the FCS research track has not validated an over production strategy.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934108", "lat": 30.04313, "lon": -94.069963, "status": "NO PLAY", "away": "Austin Peay", "home": "Lamar", "kickoff": "Sat Dec 5 · 1:00 PM CT", "venue": "Provost Umphrey Stadium", "location": "Beaumont, TX", "market": "O/U 55.5 · DraftKings", "model": "OVER edge 7.8 · projected total 63.3", "weather": "77°F · wind 12 mph, gust 20 · RH 88% · PoP 17%", "reason": "FCS-only model points over; the FCS research track has not validated an over production strategy.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934105", "lat": 45.659048, "lon": -111.049547, "status": "NO PLAY", "away": "Harvard", "home": "Montana State", "kickoff": "Sat Dec 5 · 2:00 PM CT", "venue": "Bobcat Stadium", "location": "Bozeman, MT", "market": "O/U 54.5 · DraftKings", "model": "OVER edge 4.0 · projected total 58.5", "weather": "28°F · wind 7 mph, gust 13 · RH 98% · PoP 43%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869532", "lat": 29.4169834, "lon": -98.4788143, "status": "NO PLAY", "away": "North Texas", "home": "UTSA", "kickoff": "Sat Dec 5 · 7:00 PM CT", "venue": "Alamodome", "location": "San Antonio, TX", "market": "O/U 57.5 · DraftKings", "model": "OVER edge 3.8 · projected total 61.3", "weather": "Indoor / dome", "reason": "Model points over, but overs did not validate as the production direction.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401934104", "lat": 32.8262075, "lon": -83.6522485, "status": "NO PLAY", "away": "North Dakota", "home": "Mercer", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Five Star Stadium at the Moye Complex", "location": "Macon, GA", "market": "O/U 54.5 · DraftKings", "model": "UNDER edge 2.3 · projected total 52.2", "weather": "74°F · wind 5 mph, gust 10 · RH 86% · PoP 1%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934110", "lat": 41.1092964, "lon": -80.6501885, "status": "NO PLAY", "away": "Tennessee Tech", "home": "Youngstown State", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Stambaugh Stadium", "location": "Youngstown, OH", "market": "O/U 62.5 · DraftKings", "model": "OVER edge 2.2 · projected total 64.7", "weather": "60°F · wind 5 mph, gust 10 · RH 78% · PoP 5%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401872642", "lat": 30.0937874, "lon": -95.9960913, "status": "NO PLAY", "away": "Alabama A&M", "home": "Prairie View A&M", "kickoff": "Sat Dec 5 · 1:00 PM CT", "venue": "Panther Stadium", "location": "Prairie View, TX", "market": "O/U 48.5 · DraftKings", "model": "UNDER edge 1.5 · projected total 47.0", "weather": "80°F · wind 16 mph, gust 26 · RH 79% · PoP 57%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401934103", "lat": 42.7911218, "lon": -96.9278427, "status": "NO PLAY", "away": "Northern Arizona", "home": "South Dakota", "kickoff": "Sat Dec 5 · 9:00 PM CT", "venue": "DakotaDome", "location": "Vermillion, SD", "market": "O/U 60.5 · DraftKings", "model": "OVER edge 1.4 · projected total 61.9", "weather": "Indoor / dome", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869534", "lat": 39.760056, "lon": -86.163806, "status": "NO PLAY", "away": "UCLA", "home": "Indiana", "kickoff": "Sat Dec 5 · 7:00 PM CT", "venue": "Lucas Oil Stadium", "location": "Indianapolis, IN", "market": "O/U 38.5 · DraftKings", "model": "UNDER edge 1.0 · projected total 37.5", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401934107", "lat": 44.3210182, "lon": -96.7801386, "status": "NO PLAY", "away": "Weber State", "home": "South Dakota State", "kickoff": "Sat Dec 5 · 2:00 PM CT", "venue": "Dana J. Dykhouse Stadium", "location": "Brookings, SD", "market": "O/U 61.5 · DraftKings", "model": "UNDER edge 1.0 · projected total 60.5", "weather": "41°F · wind 6 mph, gust 14 · RH 100% · PoP 86%", "reason": "FCS-only model does not meet the conservative under-edge screen.", "division": "FCS", "model_track": "FCS-only HGB"}, {"game_id": "401869545", "lat": 33.755578, "lon": -84.400881, "status": "NO PLAY", "away": "Texas", "home": "Georgia", "kickoff": "Sat Dec 5 · 3:00 PM CT", "venue": "Mercedes-Benz Stadium", "location": "Atlanta, GA", "market": "O/U 43.5 · DraftKings", "model": "OVER edge 0.8 · projected total 44.3", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401869536", "lat": 42.34, "lon": -83.045556, "status": "NO PLAY", "away": "Toledo", "home": "Buffalo", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Ford Field", "location": "Detroit, MI", "market": "O/U 48.5 · DraftKings", "model": "OVER edge 0.5 · projected total 49.0", "weather": "Indoor / dome", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401858318", "lat": 35.225833, "lon": -80.852778, "status": "NO PLAY", "away": "Wake Forest", "home": "Miami", "kickoff": "Sat Dec 5 · 11:00 AM CT", "venue": "Bank of America Stadium", "location": "Charlotte, NC", "market": "O/U 58.5 · DraftKings", "model": "OVER edge 0.4 · projected total 58.9", "weather": "73°F · wind 5 mph, gust 10 · RH 82% · PoP 1%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}];
+    const gamePoints = [{"game_id": "401862844", "lat": 40.813611, "lon": -74.074444, "status": "NO PLAY", "away": "Navy", "home": "Army", "kickoff": "Sat Dec 12 · 2:00 PM CT", "venue": "MetLife Stadium", "location": "East Rutherford, NJ", "market": "O/U 38.5 · DraftKings", "model": "UNDER edge 2.6 · projected total 35.9", "weather": "51°F · wind 9 mph, gust 16 · RH 48% · PoP 0%", "reason": "Model edge is below the 3.5-point lean threshold and 4.0-point production threshold.", "division": "FBS", "model_track": "GENERAL HGB"}, {"game_id": "401934111", "lat": 45.659048, "lon": -111.049547, "status": "NO LINE", "away": "Mercer", "home": "Montana State", "kickoff": "Fri Dec 11 · 8:00 PM CT", "venue": "Bobcat Stadium", "location": "Bozeman, MT", "market": "No current total", "model": "Not scored", "weather": "NWS scoring waits until a current market total is available.", "reason": "No current FCS market total is available.", "division": "FCS", "model_track": "GENERAL HGB"}, {"game_id": "401934112", "lat": 44.3210182, "lon": -96.7801386, "status": "NO LINE", "away": "Youngstown State", "home": "South Dakota State", "kickoff": "Sat Dec 12 · 11:00 AM CT", "venue": "Dana J. Dykhouse Stadium", "location": "Brookings, SD", "market": "No current total", "model": "Not scored", "weather": "NWS scoring waits until a current market total is available.", "reason": "No current FCS market total is available.", "division": "FCS", "model_track": "GENERAL HGB"}, {"game_id": "401934114", "lat": 31.625719, "lon": -94.6444034, "status": "NO LINE", "away": "Austin Peay", "home": "Stephen F. Austin", "kickoff": "Sat Dec 12 · 2:00 PM CT", "venue": "Homer Bryce Stadium", "location": "Nacogdoches, TX", "market": "No current total", "model": "Not scored", "weather": "NWS scoring waits until a current market total is available.", "reason": "No current FCS market total is available.", "division": "FCS", "model_track": "GENERAL HGB"}, {"game_id": "401934113", "lat": 32.2191836, "lon": -98.2130634, "status": "NO LINE", "away": "South Dakota", "home": "Tarleton State", "kickoff": "Sat Dec 12 · 6:45 PM CT", "venue": "Memorial Stadium (Stephenville, TX)", "location": "Stephenville, TX", "market": "No current total", "model": "Not scored", "weather": "NWS scoring waits until a current market total is available.", "reason": "No current FCS market total is available.", "division": "FCS", "model_track": "GENERAL HGB"}];
     const statusColors = { 'QUALIFIES':'#22c55e', 'LEAN':'#8b5cf6', 'WATCH':'#f59e0b', 'NO PLAY':'#ef4444', 'NO LINE':'#64748b' };
 
     function escapeHtml(value) {
