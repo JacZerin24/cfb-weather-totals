@@ -1,6 +1,6 @@
 # NFL Live Weekly Paper Board
 
-Generated: 2026-12-07T08:58:10.696920+00:00
+Generated: 2026-12-07T23:18:56.336001+00:00
 
 Frozen protocol: nfl_totals_paper_v1 v1
 
@@ -8,4 +8,4 @@ This board is operational paper-mode output. First-attempt scheduled runs archiv
 
 | status      | decision_state   |   week | away_team   | home_team   | kickoff_utc               |   closing_total |   consensus_over_price |   forecast_temp_24h |   forecast_wind_24h |   pred_market_residual |   over_probability |   model_projected_total |
 |:------------|:-----------------|-------:|:------------|:------------|:--------------------------|----------------:|-----------------------:|--------------------:|--------------------:|-----------------------:|-------------------:|------------------------:|
-| PAST WINDOW | PAST_24H_WINDOW  |     13 | DAL         | SEA         | 2026-12-08 01:15:00+00:00 |            51.5 |                   -109 |                49.1 |                10.5 |               -4.59066 |           0.303019 |                 46.9093 |
+| PAST WINDOW | PAST_24H_WINDOW  |     13 | DAL         | SEA         | 2026-12-08 01:15:00+00:00 |              51 |                   -110 |                49.1 |                10.5 |               -4.59966 |           0.303019 |                 46.4003 |
