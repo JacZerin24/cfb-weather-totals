@@ -6,7 +6,7 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Prospective performance
 
-- Official decisions graded: 99
+- Official decisions graded: 106
 - Official entries graded: 2
 - Record: 1-1-0 pushes
 - Win rate: 50.00%
@@ -23,15 +23,15 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Calibration
 
-- Calibration decisions: 96
-- Brier score: 0.257
+- Calibration decisions: 103
+- Brier score: 0.256
 - Empirical base-rate Brier: 0.250
-- Mean predicted P(OVER): 47.40%
-- Observed OVER rate: 52.08%
+- Mean predicted P(OVER): 47.15%
+- Observed OVER rate: 51.46%
 
 ## Frozen-signal stability
 
-- Monitor coverage: 100.00%
+- Monitor coverage: 99.07%
 - Official NO PLAYs that qualified later: 2
 - Official entries that faded to NO PLAY later: 1
 - Later tier upgrades: 0
@@ -39,6 +39,6 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Pre-registered gate
 
-- Unmet checks: sample_graded_entries, sample_graded_official_decisions, sample_entries_with_clv, sample_distinct_entry_weeks, performance_positive_captured_price_roi, performance_brier_at_most_threshold, performance_brier_not_worse_than_empirical_base_rate
+- Unmet checks: sample_graded_entries, sample_entries_with_clv, sample_distinct_entry_weeks, performance_positive_captured_price_roi, performance_brier_at_most_threshold, performance_brier_not_worse_than_empirical_base_rate
 
 The frozen v1 protocol and its historical backtests are not re-optimized from these results.
