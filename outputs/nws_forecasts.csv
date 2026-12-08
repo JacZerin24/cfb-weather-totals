@@ -1,5 +1,5 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
-401862844,Navy,Army,2026-12-12 20:00:00+00:00,MetLife Stadium,False,ok,OKX,51.0,32.0,48.0,8.055453644,13.809349104,0.0,,,No meaningful precipitation signal
+401862844,Navy,Army,2026-12-12 20:00:00+00:00,MetLife Stadium,False,ok,OKX,49.0,29.0,46.0,6.904674552,13.809349104,0.0,,,No meaningful precipitation signal
 401934111,Mercer,Montana State,2026-12-12 02:00:00+00:00,Bobcat Stadium,False,,,,,,,,,,,
 401934112,Youngstown State,South Dakota State,2026-12-12 17:00:00+00:00,Dana J. Dykhouse Stadium,False,,,,,,,,,,,
 401934114,Austin Peay,Stephen F. Austin,2026-12-12 20:00:00+00:00,Homer Bryce Stadium,False,,,,,,,,,,,
