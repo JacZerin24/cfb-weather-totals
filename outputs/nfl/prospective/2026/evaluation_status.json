@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T06:10:24.492459+00:00",
+  "generated_at_utc": "2026-12-12T22:44:57.536440+00:00",
   "evaluation_id": "nfl_totals_prospective_eval_v1",
   "protocol_id": "nfl_totals_paper_v1",
   "status": "INSUFFICIENT_SAMPLE",
@@ -32,7 +32,7 @@
     "empirical_base_rate": 0.5047619047619047,
     "empirical_base_rate_brier": 0.24997732426303856,
     "monitored_decisions": 108,
-    "monitor_coverage_fraction": 1.0,
+    "monitor_coverage_fraction": 0.9818181818181818,
     "late_qualifiers_after_freeze": 2,
     "official_entries_faded": 1,
     "tier_upgrades_later": 0,
