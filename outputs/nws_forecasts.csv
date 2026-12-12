@@ -1,5 +1,5 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
 401934112,Youngstown State,South Dakota State,2026-12-12 17:00:00+00:00,Dana J. Dykhouse Stadium,False,ok,FSD,32.0,25.0,75.0,17.26168638,28.7694773,1.0,0.0,0.0,No meaningful precipitation signal
+401934113,South Dakota,Tarleton State,2026-12-13 00:45:00+00:00,"Memorial Stadium (Stephenville, TX)",False,ok,FWD,62.0,39.0,43.0,4.603116368,11.50779092,0.0,0.0,0.0,No meaningful precipitation signal
 401862844,Navy,Army,2026-12-12 20:00:00+00:00,MetLife Stadium,False,ok,OKX,47.0,25.0,42.0,6.904674552,12.658570012,0.0,0.0,0.0,No meaningful precipitation signal
-401934113,South Dakota,Tarleton State,2026-12-13 00:45:00+00:00,"Memorial Stadium (Stephenville, TX)",False,ok,FWD,62.0,37.0,39.0,5.75389546,14.960128196000001,0.0,0.0,0.0,No meaningful precipitation signal
 401934114,Austin Peay,Stephen F. Austin,2026-12-12 20:00:00+00:00,Homer Bryce Stadium,False,ok,SHV,69.0,65.0,87.0,11.50779092,19.563244564,17.0,0.01,0.0,No meaningful precipitation signal
