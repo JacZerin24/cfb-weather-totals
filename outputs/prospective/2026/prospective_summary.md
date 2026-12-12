@@ -17,8 +17,8 @@ Immutable board snapshots and close captures remain the source of truth. Derived
 
 | scope        |   official_games |   qualifying_entries |   settled_qualifying_entries |   excluded_qualifying_entries |   pending_qualifying_entries |   graded_ex_pushes |   wins |   losses |   pushes |   hit_rate_ex_pushes |   net_units_1u_at_-110 |   roi_per_graded_entry |   qualifiers_with_clv |   average_clv_points |   median_clv_points |   positive_clv_rate |
 |:-------------|-----------------:|---------------------:|-----------------------------:|------------------------------:|-----------------------------:|-------------------:|-------:|---------:|---------:|---------------------:|-----------------------:|-----------------------:|----------------------:|---------------------:|--------------------:|--------------------:|
-| ALL          |             1797 |                   33 |                           31 |                             1 |                            1 |                 31 |     15 |       16 |        0 |             0.483871 |               -2.36364 |             -0.0762463 |                    13 |             0.403846 |                0    |            0.307692 |
-| FCS-only HGB |              651 |                   16 |                           14 |                             1 |                            1 |                 14 |      9 |        5 |        0 |             0.642857 |                3.18182 |              0.227273  |                     8 |             0.75     |                0    |            0.375    |
+| ALL          |             1797 |                   33 |                           32 |                             1 |                            0 |                 32 |     16 |       16 |        0 |             0.5      |               -1.45455 |             -0.0454545 |                    13 |             0.403846 |                0    |            0.307692 |
+| FCS-only HGB |              651 |                   16 |                           15 |                             1 |                            0 |                 15 |     10 |        5 |        0 |             0.666667 |                4.09091 |              0.272727  |                     8 |             0.75     |                0    |            0.375    |
 | GENERAL HGB  |             1146 |                   17 |                           17 |                             0 |                            0 |                 17 |      6 |       11 |        0 |             0.352941 |               -5.54545 |             -0.326203  |                     5 |            -0.15     |               -0.25 |            0.2      |
 
 ## Data-integrity corrections
@@ -29,7 +29,7 @@ Immutable board snapshots and close captures remain the source of truth. Derived
 
 ## Data integrity
 
-- Immutable board snapshots: 187
+- Immutable board snapshots: 188
 - Immutable close captures: 79
 - Official game entries selected: 1797
 
