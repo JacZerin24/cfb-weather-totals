@@ -1,10 +1,10 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
-401874298,Texas Tech,Miami,2026-12-20 00:30:00+00:00,Hard Rock Stadium,False,ok,MFL,65.0,57.0,75.0,9.206232736,18.412465472,6.0,0.0,0.0,No meaningful precipitation signal
+401874298,Texas Tech,Miami,2026-12-20 00:30:00+00:00,Hard Rock Stadium,False,ok,MFL,64.0,55.0,73.0,10.357011828,19.563244564,1.0,0.0,0.0,No meaningful precipitation signal
 401932016,South Alabama,Fresno State,2026-12-17 00:30:00+00:00,Hiram Bithorn Stadium,False,missing_coordinates,,,,,,,,,,Venue coordinates unavailable
-401874296,Iowa,Tennessee,2026-12-19 17:00:00+00:00,Neyland Stadium,False,ok,MRX,40.0,30.0,67.0,1.150779092,4.603116368,0.0,0.0,0.0,No meaningful precipitation signal
-401935635,Stephen F. Austin,Montana State,2026-12-20 01:00:00+00:00,Bobcat Stadium,False,ok,TFX,36.0,29.0,75.0,14.960128196000001,41.428047312,53.0,0.030000000000000002,0.0,Measurable precipitation forecast
-401874405,UConn,Florida Atlantic,2026-12-18 16:00:00+00:00,FAU Stadium,False,ok,MFL,72.0,65.0,79.0,12.658570012,19.563244564,23.0,0.0,0.0,No meaningful precipitation signal
-401935634,South Dakota,South Dakota State,2026-12-19 21:00:00+00:00,Dana J. Dykhouse Stadium,False,ok,FSD,41.0,32.0,70.0,11.50779092,21.864802748000002,3.0,,,No meaningful precipitation signal
-401874406,Cincinnati,Alabama,2026-12-18 19:30:00+00:00,Raymond James Stadium,False,ok,TBW,67.0,50.0,56.0,5.75389546,10.357011828,0.0,0.0,0.0,No meaningful precipitation signal
-401874297,Boise State,Texas,2026-12-19 20:30:00+00:00,DKR-Texas Memorial Stadium,False,ok,EWX,62.0,38.0,41.0,3.452337276,9.206232736,0.0,0.0,0.0,No meaningful precipitation signal
-401874295,Indiana,BYU,2026-12-19 01:00:00+00:00,LaVell Edwards Stadium,False,ok,SLC,41.0,26.0,54.0,1.150779092,3.452337276,0.0,0.0,0.0,No meaningful precipitation signal
+401935635,Stephen F. Austin,Montana State,2026-12-20 01:00:00+00:00,Bobcat Stadium,False,ok,TFX,37.0,30.0,77.0,12.658570012,28.7694773,34.0,0.01,0.0,Low precipitation chance
+401874296,Iowa,Tennessee,2026-12-19 17:00:00+00:00,Neyland Stadium,False,ok,MRX,41.0,31.0,67.0,0.0,4.603116368,0.0,0.0,0.0,No meaningful precipitation signal
+401935634,South Dakota,South Dakota State,2026-12-19 21:00:00+00:00,Dana J. Dykhouse Stadium,False,ok,FSD,43.0,32.0,65.0,11.50779092,20.714023656,3.0,0.0,0.0,No meaningful precipitation signal
+401874406,Cincinnati,Alabama,2026-12-18 19:30:00+00:00,Raymond James Stadium,False,ok,TBW,67.0,53.0,59.0,6.904674552,11.50779092,1.0,0.0,0.0,No meaningful precipitation signal
+401874405,UConn,Florida Atlantic,2026-12-18 16:00:00+00:00,FAU Stadium,False,ok,MFL,75.0,69.0,82.0,12.658570012,20.714023656,66.0,0.09000000000000001,0.0,Measurable precipitation forecast
+401874297,Boise State,Texas,2026-12-19 20:30:00+00:00,DKR-Texas Memorial Stadium,False,ok,EWX,62.0,39.0,43.0,3.452337276,9.206232736,0.0,0.0,0.0,No meaningful precipitation signal
+401874295,Indiana,BYU,2026-12-19 01:00:00+00:00,LaVell Edwards Stadium,False,ok,SLC,40.0,27.0,59.0,1.150779092,3.452337276,0.0,0.0,0.0,No meaningful precipitation signal
