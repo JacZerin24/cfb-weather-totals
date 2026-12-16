@@ -207,7 +207,7 @@
     "office": "LCH"
   },
   "30.2837,-97.7325": {
-    "checked_at": "2026-11-16T21:06:16.217584+00:00",
+    "checked_at": "2026-12-16T22:14:41.433372+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/EWX/156,92/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/EWX/156,92/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/EWX/156,92",
