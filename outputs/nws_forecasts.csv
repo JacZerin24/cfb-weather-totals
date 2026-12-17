@@ -1,9 +1,9 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
 401874298,Texas Tech,Miami,2026-12-20 00:30:00+00:00,Hard Rock Stadium,False,ok,MFL,64.0,54.0,70.0,10.357011828,20.714023656,0.0,0.0,0.0,No meaningful precipitation signal
+401935635,Stephen F. Austin,Montana State,2026-12-20 01:00:00+00:00,Bobcat Stadium,False,ok,TFX,38.0,30.0,74.0,9.206232736,21.864802748000002,47.0,0.01,0.0,Low precipitation chance
 401935634,South Dakota,South Dakota State,2026-12-19 21:00:00+00:00,Dana J. Dykhouse Stadium,False,ok,FSD,44.0,32.0,62.0,12.658570012,23.01558184,0.0,0.0,0.0,No meaningful precipitation signal
-401874296,Iowa,Tennessee,2026-12-19 17:00:00+00:00,Neyland Stadium,False,ok,MRX,40.0,31.0,70.0,1.150779092,4.603116368,0.0,0.0,0.0,No meaningful precipitation signal
-401874406,Cincinnati,Alabama,2026-12-18 19:30:00+00:00,Raymond James Stadium,False,ok,TBW,67.0,52.0,58.0,5.75389546,11.50779092,0.0,0.0,0.0,No meaningful precipitation signal
-401935635,Stephen F. Austin,Montana State,2026-12-20 01:00:00+00:00,Bobcat Stadium,False,ok,TFX,38.0,30.0,73.0,10.357011828,27.618698208,40.0,0.02,0.0,Measurable precipitation forecast
-401874297,Boise State,Texas,2026-12-19 20:30:00+00:00,DKR-Texas Memorial Stadium,False,ok,EWX,61.0,35.0,38.0,2.301558184,6.904674552,0.0,0.0,0.0,No meaningful precipitation signal
+401874296,Iowa,Tennessee,2026-12-19 17:00:00+00:00,Neyland Stadium,False,ok,MRX,39.0,32.0,76.0,0.0,4.603116368,0.0,0.0,0.0,No meaningful precipitation signal
+401874297,Boise State,Texas,2026-12-19 20:30:00+00:00,DKR-Texas Memorial Stadium,False,ok,EWX,61.0,37.0,41.0,3.452337276,8.055453644,0.0,0.0,0.0,No meaningful precipitation signal
+401874406,Cincinnati,Alabama,2026-12-18 19:30:00+00:00,Raymond James Stadium,False,ok,TBW,67.0,55.0,65.0,5.75389546,10.357011828,1.0,0.0,0.0,No meaningful precipitation signal
 401874295,Indiana,BYU,2026-12-19 01:00:00+00:00,LaVell Edwards Stadium,False,ok,SLC,39.0,23.0,52.0,2.301558184,3.452337276,0.0,0.0,0.0,No meaningful precipitation signal
 401874405,UConn,Florida Atlantic,2026-12-18 16:00:00+00:00,FAU Stadium,False,ok,MFL,75.0,70.0,84.0,13.809349104,20.714023656,45.0,0.04,0.0,Measurable precipitation forecast
