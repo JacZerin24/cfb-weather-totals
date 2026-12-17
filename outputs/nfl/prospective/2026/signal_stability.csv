@@ -109,3 +109,4 @@ game_id,week,away_team,home_team,official_signal,official_snapshot_utc,monitor_c
 2026_13_DAL_SEA,13,DAL,SEA,NO PLAY,2026-12-07 00:40:20.615615+00:00,2,NO PLAY,False,False,False,False
 2026_14_LA_SF,14,LA,SF,NO PLAY,2026-12-12 22:44:54.310852+00:00,1,NO PLAY,False,False,False,False
 2026_14_NYG_SEA,14,NYG,SEA,NO PLAY,2026-12-12 22:44:54.310852+00:00,1,NO PLAY,False,False,False,False
+2026_15_SF_LAC,15,SF,LAC,NO PLAY,2026-12-17 01:56:00.534096+00:00,0,,False,False,False,False
