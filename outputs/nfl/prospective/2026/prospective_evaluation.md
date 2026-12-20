@@ -16,7 +16,7 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Closing-line value
 
-- Entries with CLV: 1
+- Entries with CLV: 2
 - Mean CLV: 0.500 points
 - Median CLV: 0.500 points
 - Positive CLV fraction: 100.00%

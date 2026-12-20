@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T12:53:47.132666+00:00",
+  "generated_at_utc": "2026-12-20T17:20:55.471937+00:00",
   "evaluation_id": "nfl_totals_prospective_eval_v1",
   "protocol_id": "nfl_totals_paper_v1",
   "status": "INSUFFICIENT_SAMPLE",
@@ -20,7 +20,7 @@
     "captured_price_roi": -0.04545454545454547,
     "flat_minus110_units": -0.09090909090909094,
     "flat_minus110_roi": -0.04545454545454547,
-    "entries_with_clv": 1,
+    "entries_with_clv": 2,
     "mean_clv_points": 0.5,
     "median_clv_points": 0.5,
     "positive_clv_fraction": 1.0,
