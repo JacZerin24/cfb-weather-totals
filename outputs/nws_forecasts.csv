@@ -1,6 +1,17 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
-401874298,Texas Tech,Miami,2026-12-20 00:30:00+00:00,Hard Rock Stadium,False,ok,MFL,65.0,55.0,70.0,9.206232736,18.412465472,0.0,0.0,0.0,No meaningful precipitation signal
-401935634,South Dakota,South Dakota State,2026-12-19 21:00:00+00:00,Dana J. Dykhouse Stadium,False,ok,FSD,45.0,27.0,49.0,11.50779092,21.864802748000002,1.0,0.0,0.0,No meaningful precipitation signal
-401874296,Iowa,Tennessee,2026-12-19 17:00:00+00:00,Neyland Stadium,False,ok,MRX,38.0,25.0,59.0,1.150779092,5.75389546,0.0,0.0,0.0,No meaningful precipitation signal
-401874297,Boise State,Texas,2026-12-19 20:30:00+00:00,DKR-Texas Memorial Stadium,False,ok,EWX,64.0,34.0,33.0,3.452337276,6.904674552,0.0,0.0,0.0,No meaningful precipitation signal
-401935635,Stephen F. Austin,Montana State,2026-12-20 01:00:00+00:00,Bobcat Stadium,False,ok,TFX,36.0,32.0,85.0,5.75389546,13.809349104,52.0,0.030000000000000002,0.0,Measurable precipitation forecast
+401874409,Delaware,Miami (OH),2026-12-22 18:30:00+00:00,Juan Ramón Loubriel Stadium,False,missing_coordinates,,,,,,,,,,Venue coordinates unavailable
+401874416,San Diego State,UNLV,2026-12-25 00:00:00+00:00,Clarence T.C. Ching Athletics Complex,False,ok,HFO,80.0,66.0,62.0,14.960128196000001,20.714023656,9.0,0.0,0.0,No meaningful precipitation signal
+401874419,Illinois,North Carolina,2026-12-26 20:30:00+00:00,Bank of America Stadium,False,ok,GSP,53.0,33.0,46.0,6.904674552,16.110907288,0.0,0.0,0.0,No meaningful precipitation signal
+401874411,Arizona State,Washington,2026-12-23 01:30:00+00:00,Independence Stadium,False,ok,SHV,66.0,63.0,90.0,9.206232736,14.960128196000001,60.0,0.16,0.0,Measurable precipitation forecast
+401915245,Stanford,Oregon State,2026-12-24 00:30:00+00:00,Snapdragon Stadium,False,ok,SGX,62.0,30.0,29.0,3.452337276,6.904674552,0.0,0.0,0.0,No meaningful precipitation signal
+401874414,Liberty,New Mexico,2026-12-24 02:00:00+00:00,Ford Center At The Star,True,indoor,,,,,,,,,,Indoor/dome game
+401874420,Marshall,Central Michigan,2026-12-26 22:30:00+00:00,Hancock Whitney Stadium,False,ok,MOB,56.0,41.0,57.0,4.603116368,6.904674552,2.0,0.0,0.0,No meaningful precipitation signal
+401874413,UTSA,Air Force,2026-12-23 22:30:00+00:00,Amon G. Carter Stadium,False,ok,FWD,49.0,21.0,33.0,14.960128196000001,25.317140024,1.0,0.0,0.0,No meaningful precipitation signal
+401874422,Minnesota,UCF,2026-12-27 00:30:00+00:00,Mountain America Stadium,False,ok,PSR,67.0,22.0,18.0,1.150779092,2.301558184,0.0,0.0,0.0,No meaningful precipitation signal
+401874418,James Madison,Pittsburgh,2026-12-26 19:00:00+00:00,Fenway Park,False,ok,BOX,47.0,28.0,47.0,10.357011828,20.714023656,1.0,0.0,,No meaningful precipitation signal
+401874407,App State,Middle Tennessee,2026-12-21 16:00:00+00:00,Brooks Stadium (SC),False,ok,ILM,52.0,36.0,53.0,4.603116368,8.055453644,0.0,0.0,0.0,No meaningful precipitation signal
+401874408,Western Michigan,Texas State,2026-12-21 19:30:00+00:00,Albertsons Stadium,False,ok,BOI,40.0,23.0,49.0,12.658570012,23.01558184,0.0,0.0,0.0,No meaningful precipitation signal
+401874412,Louisiana,Jacksonville State,2026-12-23 19:00:00+00:00,Caesars Superdome,True,indoor,,,,,,,,,,Indoor/dome game
+401874417,Virginia,Northwestern,2026-12-26 17:00:00+00:00,Yankee Stadium,False,ok,OKX,45.0,29.0,53.0,11.50779092,19.563244564,1.0,,,No meaningful precipitation signal
+401874410,Toledo,Georgia Southern,2026-12-22 22:00:00+00:00,FBC Mortgage Stadium,False,ok,MLB,73.0,65.0,76.0,11.50779092,19.563244564,18.0,0.030000000000000002,0.0,Measurable precipitation forecast
+401874415,Wyoming,Tulane,2026-12-24 19:30:00+00:00,University Stadium (NM),False,ok,ABQ,34.0,1.0,23.0,4.603116368,6.904674552,0.0,0.0,0.0,No meaningful precipitation signal
