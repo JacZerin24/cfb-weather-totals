@@ -6,28 +6,28 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Prospective performance
 
-- Official decisions graded: 112
-- Official entries graded: 2
-- Record: 1-1-0 pushes
-- Win rate: 50.00%
-- 95% Wilson interval: 9.45% to 90.55%
-- Captured-price ROI: -4.55% (-0.091 units)
-- Flat -110 reference ROI: -4.55%
+- Official decisions graded: 120
+- Official entries graded: 3
+- Record: 2-1-0 pushes
+- Win rate: 66.67%
+- 95% Wilson interval: 20.77% to 93.85%
+- Captured-price ROI: 27.27% (0.818 units)
+- Flat -110 reference ROI: 27.27%
 
 ## Closing-line value
 
-- Entries with CLV: 2
-- Mean CLV: 0.500 points
+- Entries with CLV: 3
+- Mean CLV: 0.833 points
 - Median CLV: 0.500 points
 - Positive CLV fraction: 100.00%
 
 ## Calibration
 
-- Calibration decisions: 109
-- Brier score: 0.252
+- Calibration decisions: 117
+- Brier score: 0.250
 - Empirical base-rate Brier: 0.250
-- Mean predicted P(OVER): 46.97%
-- Observed OVER rate: 51.38%
+- Mean predicted P(OVER): 47.43%
+- Observed OVER rate: 50.43%
 
 ## Frozen-signal stability
 
@@ -39,6 +39,6 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Pre-registered gate
 
-- Unmet checks: sample_graded_entries, sample_entries_with_clv, sample_distinct_entry_weeks, performance_positive_captured_price_roi, performance_brier_at_most_threshold, performance_brier_not_worse_than_empirical_base_rate
+- Unmet checks: sample_graded_entries, sample_entries_with_clv, sample_distinct_entry_weeks, performance_brier_at_most_threshold, performance_brier_not_worse_than_empirical_base_rate
 
 The frozen v1 protocol and its historical backtests are not re-optimized from these results.
