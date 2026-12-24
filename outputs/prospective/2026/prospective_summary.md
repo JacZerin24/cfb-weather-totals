@@ -17,9 +17,9 @@ Immutable board snapshots and close captures remain the source of truth. Derived
 
 | scope        |   official_games |   qualifying_entries |   settled_qualifying_entries |   excluded_qualifying_entries |   pending_qualifying_entries |   graded_ex_pushes |   wins |   losses |   pushes |   hit_rate_ex_pushes |   net_units_1u_at_-110 |   roi_per_graded_entry |   qualifiers_with_clv |   average_clv_points |   median_clv_points |   positive_clv_rate |
 |:-------------|-----------------:|---------------------:|-----------------------------:|------------------------------:|-----------------------------:|-------------------:|-------:|---------:|---------:|---------------------:|-----------------------:|-----------------------:|----------------------:|---------------------:|--------------------:|--------------------:|
-| ALL          |             1805 |                   34 |                           32 |                             1 |                            1 |                 32 |     16 |       16 |        0 |             0.5      |               -1.45455 |             -0.0454545 |                    13 |             0.403846 |                0    |            0.307692 |
+| ALL          |             1811 |                   34 |                           32 |                             1 |                            1 |                 32 |     16 |       16 |        0 |             0.5      |               -1.45455 |             -0.0454545 |                    13 |             0.403846 |                0    |            0.307692 |
 | FCS-only HGB |              653 |                   16 |                           15 |                             1 |                            0 |                 15 |     10 |        5 |        0 |             0.666667 |                4.09091 |              0.272727  |                     8 |             0.75     |                0    |            0.375    |
-| GENERAL HGB  |             1152 |                   18 |                           17 |                             0 |                            1 |                 17 |      6 |       11 |        0 |             0.352941 |               -5.54545 |             -0.326203  |                     5 |            -0.15     |               -0.25 |            0.2      |
+| GENERAL HGB  |             1158 |                   18 |                           17 |                             0 |                            1 |                 17 |      6 |       11 |        0 |             0.352941 |               -5.54545 |             -0.326203  |                     5 |            -0.15     |               -0.25 |            0.2      |
 
 ## Data-integrity corrections
 
@@ -29,9 +29,9 @@ Immutable board snapshots and close captures remain the source of truth. Derived
 
 ## Data integrity
 
-- Immutable board snapshots: 213
+- Immutable board snapshots: 215
 - Immutable close captures: 79
-- Official game entries selected: 1805
+- Official game entries selected: 1811
 
 Every immutable CSV filename contains the first 12 characters of its SHA-256 content hash. The rebuild verifies those hashes before selecting entries.
 
