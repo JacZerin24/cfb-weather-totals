@@ -2,7 +2,7 @@
 
 Frozen protocol: nfl_totals_paper_v1
 
-- Official decisions recorded: 122
+- Official decisions recorded: 123
 - Official paper entries: 4
 - Near-kickoff benchmarks: 3
 
