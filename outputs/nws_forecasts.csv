@@ -1,8 +1,7 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
 401874416,San Diego State,UNLV,2026-12-25 00:00:00+00:00,Clarence T.C. Ching Athletics Complex,False,ok,HFO,80.0,65.0,60.0,16.110907288,21.864802748000002,19.0,0.0,0.0,No meaningful precipitation signal
 401874420,Marshall,Central Michigan,2026-12-26 22:30:00+00:00,Hancock Whitney Stadium,False,ok,MOB,58.0,46.0,64.0,6.904674552,10.357011828,1.0,0.0,0.0,No meaningful precipitation signal
-401874419,Illinois,North Carolina,2026-12-26 20:30:00+00:00,Bank of America Stadium,False,ok,GSP,50.0,31.0,49.0,4.603116368,10.357011828,0.0,0.0,0.0,No meaningful precipitation signal
-401874422,Minnesota,UCF,2026-12-27 00:30:00+00:00,Mountain America Stadium,False,ok,PSR,65.0,27.0,24.0,1.150779092,2.301558184,0.0,0.0,0.0,No meaningful precipitation signal
+401874419,Illinois,North Carolina,2026-12-26 20:30:00+00:00,Bank of America Stadium,False,ok,GSP,50.0,32.0,50.0,5.75389546,12.658570012,0.0,0.0,0.0,No meaningful precipitation signal
+401874422,Minnesota,UCF,2026-12-27 00:30:00+00:00,Mountain America Stadium,False,ok,PSR,65.0,28.0,25.0,1.150779092,2.301558184,0.0,0.0,0.0,No meaningful precipitation signal
 401874418,James Madison,Pittsburgh,2026-12-26 19:00:00+00:00,Fenway Park,False,ok,BOX,44.0,28.0,53.0,10.357011828,19.563244564,0.0,0.0,0.0,No meaningful precipitation signal
-401874417,Virginia,Northwestern,2026-12-26 17:00:00+00:00,Yankee Stadium,False,ok,OKX,43.0,26.0,51.0,11.50779092,18.412465472,0.0,0.0,0.0,No meaningful precipitation signal
-401874415,Wyoming,Tulane,2026-12-24 19:30:00+00:00,University Stadium (NM),False,ok,ABQ,36.0,4.0,25.0,8.055453644,11.50779092,0.0,0.0,0.0,No meaningful precipitation signal
+401874417,Virginia,Northwestern,2026-12-26 17:00:00+00:00,Yankee Stadium,False,ok,OKX,42.0,26.0,53.0,11.50779092,19.563244564,0.0,0.0,0.0,No meaningful precipitation signal
