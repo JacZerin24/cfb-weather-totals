@@ -2,8 +2,8 @@
 
 Frozen protocol: nfl_totals_paper_v1
 
-- Official decisions recorded: 132
-- Official paper entries: 6
+- Official decisions recorded: 134
+- Official paper entries: 7
 - Near-kickoff benchmarks: 3
 
 Official decisions are selected from content-hashed immutable decision snapshots. The first eligible scheduled snapshot inside the frozen 24-hour window is permanent for that game.

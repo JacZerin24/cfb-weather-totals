@@ -31,9 +31,9 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Frozen-signal stability
 
-- Monitor coverage: 95.45%
+- Monitor coverage: 98.51%
 - Official NO PLAYs that qualified later: 2
-- Official entries that faded to NO PLAY later: 2
+- Official entries that faded to NO PLAY later: 3
 - Later tier upgrades: 0
 - Later tier downgrades: 1
 
