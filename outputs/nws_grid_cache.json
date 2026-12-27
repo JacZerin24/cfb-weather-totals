@@ -54,7 +54,7 @@
     "office": "TBW"
   },
   "28.5392,-81.4028": {
-    "checked_at": "2026-11-18T19:25:28.203514+00:00",
+    "checked_at": "2026-12-27T16:21:35.512623+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/MLB/25,68/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/MLB/25,68/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/MLB/25,68",
@@ -215,6 +215,15 @@
     "grid_y": 92,
     "office": "EWX"
   },
+  "30.3239,-81.6375": {
+    "checked_at": "2026-12-27T16:21:35.545337+00:00",
+    "forecast_hourly_url": "https://api.weather.gov/gridpoints/JAX/66,64/forecast/hourly",
+    "forecast_url": "https://api.weather.gov/gridpoints/JAX/66,64/forecast",
+    "grid_data_url": "https://api.weather.gov/gridpoints/JAX/66,64",
+    "grid_x": 66,
+    "grid_y": 64,
+    "office": "JAX"
+  },
   "30.4120,-91.1838": {
     "checked_at": "2026-11-02T20:49:29.527482+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/LIX/25,107/forecast/hourly",
@@ -342,7 +351,7 @@
     "office": "SHV"
   },
   "31.7733,-106.5080": {
-    "checked_at": "2026-11-09T21:29:19.204699+00:00",
+    "checked_at": "2026-12-27T16:21:35.624600+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/EPZ/99,56/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/EPZ/99,56/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/EPZ/99,56",
@@ -378,7 +387,7 @@
     "office": "FWD"
   },
   "32.2288,-110.9489": {
-    "checked_at": "2026-11-02T20:49:25.352498+00:00",
+    "checked_at": "2026-12-27T16:21:35.734423+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/TWC/92,49/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/TWC/92,49/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/TWC/92,49",
@@ -540,7 +549,7 @@
     "office": "FFC"
   },
   "32.8377,-96.7828": {
-    "checked_at": "2026-11-11T21:24:04.001980+00:00",
+    "checked_at": "2026-12-27T16:21:35.704639+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/FWD/90,107/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/FWD/90,107/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/FWD/90,107",
@@ -639,7 +648,7 @@
     "office": "JAN"
   },
   "33.5207,-86.8024": {
-    "checked_at": "2026-11-16T21:06:21.460499+00:00",
+    "checked_at": "2026-12-27T16:21:35.481216+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/BMX/59,84/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/BMX/59,84/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/BMX/59,84",
@@ -738,7 +747,7 @@
     "office": "FFC"
   },
   "34.1613,-118.1676": {
-    "checked_at": "2026-11-11T21:24:00.108675+00:00",
+    "checked_at": "2026-12-27T16:21:35.658981+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/LOX/159,49/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/LOX/159,49/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/LOX/159,49",
@@ -855,7 +864,7 @@
     "office": "LZK"
   },
   "35.1209,-89.9771": {
-    "checked_at": "2026-11-22T17:14:02.265854+00:00",
+    "checked_at": "2026-12-27T16:21:35.767659+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/MEG/45,66/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/MEG/45,66/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/MEG/45,66",
@@ -1071,7 +1080,7 @@
     "office": "TSA"
   },
   "36.1665,-86.7713": {
-    "checked_at": "2026-11-11T18:44:20.814541+00:00",
+    "checked_at": "2026-12-27T16:21:35.576078+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/OHX/50,57/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/OHX/50,57/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/OHX/50,57",
@@ -1431,7 +1440,7 @@
     "office": "TOP"
   },
   "38.9847,-76.5076": {
-    "checked_at": "2026-11-04T20:49:18.072142+00:00",
+    "checked_at": "2026-12-27T16:21:35.429854+00:00",
     "forecast_hourly_url": "https://api.weather.gov/gridpoints/LWX/114,78/forecast/hourly",
     "forecast_url": "https://api.weather.gov/gridpoints/LWX/114,78/forecast",
     "grid_data_url": "https://api.weather.gov/gridpoints/LWX/114,78",
