@@ -6,14 +6,13 @@ game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_of
 401874427,Louisville,Auburn,2026-12-30 16:30:00+00:00,EverBank Stadium,False,ok,JAX,48.0,39.0,71.0,6.904674552,9.206232736,0.0,0.0,0.0,No meaningful precipitation signal
 401923399,Ohio,North Dakota State,2027-01-02 21:30:00+00:00,Arizona Stadium,False,ok,TWC,56.0,43.0,62.0,20.714023656,29.920256392000002,67.0,0.19,0.0,Measurable precipitation forecast
 401874299,Miami,Utah,2026-12-31 00:30:00+00:00,State Farm Stadium,True,indoor,,,,,,,,,,Indoor/dome game
+401874424,East Carolina,South Carolina,2026-12-29 19:00:00+00:00,Protective Stadium,False,ok,BMX,52.0,36.0,54.0,9.206232736,16.110907288,0.0,0.0,0.0,No meaningful precipitation signal
 401874432,Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,Camping World Stadium,False,ok,MLB,64.0,51.0,63.0,5.75389546,9.206232736,0.0,0.0,0.0,No meaningful precipitation signal
 401874431,Baylor,Missouri,2027-01-01 00:30:00+00:00,NRG Stadium,True,indoor,,,,,,,,,,Indoor/dome game
 401874320,Iowa,Notre Dame,2027-01-01 17:00:00+00:00,AT&T Stadium,True,indoor,,,,,,,,,,Indoor/dome game
 401874425,Oklahoma State,Clemson,2026-12-29 22:30:00+00:00,Camping World Stadium,False,ok,MLB,58.0,44.0,60.0,8.055453644,12.658570012,0.0,0.0,0.0,No meaningful precipitation signal
 401874429,Florida,Nebraska,2026-12-31 17:00:00+00:00,Raymond James Stadium,False,ok,TBW,59.0,43.0,55.0,5.75389546,10.357011828,0.0,0.0,0.0,No meaningful precipitation signal
-401874321,Texas,Wake Forest,2027-01-02 01:00:00+00:00,Rose Bowl,False,ok,LOX,56.0,51.0,82.0,12.658570012,29.920256392000002,97.0,1.1300000000000001,0.0,Measurable precipitation forecast
+401874321,Texas,Wake Forest,2027-01-02 01:00:00+00:00,Rose Bowl,False,ok,LOX,56.0,51.0,82.0,12.658570012,19.563244564,97.0,1.1300000000000001,0.0,Measurable precipitation forecast
 401874426,Houston,Oregon,2026-12-30 02:00:00+00:00,Alamodome,True,indoor,,,,,,,,,,Indoor/dome game
 401874395,Iowa State,LSU,2027-01-03 00:30:00+00:00,Simmons Bank Liberty Stadium,False,ok,MEG,53.0,48.0,83.0,5.75389546,11.50779092,5.0,0.0,0.0,No meaningful precipitation signal
-401874424,East Carolina,South Carolina,2026-12-29 19:00:00+00:00,Protective Stadium,False,ok,BMX,52.0,36.0,54.0,9.206232736,16.110907288,0.0,0.0,0.0,No meaningful precipitation signal
-401915453,Duke,Arizona,2026-12-28 22:00:00+00:00,Snapdragon Stadium,False,ok,SGX,71.0,48.0,44.0,11.50779092,19.563244564,0.0,0.0,0.0,No meaningful precipitation signal
 401874430,USC,Ole Miss,2026-12-31 20:45:00+00:00,Allegiant Stadium,True,indoor,,,,,,,,,,Indoor/dome game
