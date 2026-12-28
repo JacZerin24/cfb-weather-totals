@@ -6,13 +6,13 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Prospective performance
 
-- Official decisions graded: 126
-- Official entries graded: 5
-- Record: 3-2-0 pushes
-- Win rate: 60.00%
-- 95% Wilson interval: 23.07% to 88.24%
-- Captured-price ROI: 14.55% (0.727 units)
-- Flat -110 reference ROI: 14.55%
+- Official decisions graded: 134
+- Official entries graded: 7
+- Record: 4-3-0 pushes
+- Win rate: 57.14%
+- 95% Wilson interval: 25.05% to 84.18%
+- Captured-price ROI: 9.09% (0.636 units)
+- Flat -110 reference ROI: 9.09%
 
 ## Closing-line value
 
@@ -23,11 +23,11 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Calibration
 
-- Calibration decisions: 123
+- Calibration decisions: 131
 - Brier score: 0.252
 - Empirical base-rate Brier: 0.250
-- Mean predicted P(OVER): 47.70%
-- Observed OVER rate: 49.59%
+- Mean predicted P(OVER): 48.18%
+- Observed OVER rate: 48.85%
 
 ## Frozen-signal stability
 
