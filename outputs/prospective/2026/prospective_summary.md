@@ -29,7 +29,7 @@ Immutable board snapshots and close captures remain the source of truth. Derived
 
 ## Data integrity
 
-- Immutable board snapshots: 228
+- Immutable board snapshots: 229
 - Immutable close captures: 79
 - Official game entries selected: 1811
 
