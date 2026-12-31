@@ -1,13 +1,11 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
-401874433,Memphis,Louisiana Tech,2027-01-02 20:30:00+00:00,Gerald J. Ford Stadium,False,ok,FWD,74.0,62.0,66.0,17.26168638,31.071035484,3.0,0.0,0.0,No meaningful precipitation signal
-401874396,SMU,UCLA,2026-12-31 19:00:00+00:00,Sun Bowl,False,ok,EPZ,59.0,37.0,44.0,2.301558184,4.603116368,0.0,0.0,0.0,No meaningful precipitation signal
+401874433,Memphis,Louisiana Tech,2027-01-02 20:30:00+00:00,Gerald J. Ford Stadium,False,ok,FWD,75.0,61.0,62.0,17.26168638,29.920256392000002,7.0,0.0,0.0,No meaningful precipitation signal
+401874396,SMU,UCLA,2026-12-31 19:00:00+00:00,Sun Bowl,False,ok,EPZ,59.0,36.0,41.0,2.301558184,5.75389546,0.0,0.0,0.0,No meaningful precipitation signal
 401874342,BYU,Georgia,2027-01-01 21:00:00+00:00,Mercedes-Benz Stadium,True,indoor,,,,,,,,,,Indoor/dome game
-401874321,Texas,Wake Forest,2027-01-02 01:00:00+00:00,Rose Bowl,False,ok,LOX,55.0,51.0,86.0,12.658570012,17.26168638,97.0,0.51,0.0,Measurable precipitation forecast
-401923399,Ohio,North Dakota State,2027-01-02 21:30:00+00:00,Arizona Stadium,False,ok,TWC,57.0,46.0,67.0,19.563244564,29.920256392000002,80.0,0.08,0.0,Measurable precipitation forecast
-401874299,Miami,Utah,2026-12-31 00:30:00+00:00,State Farm Stadium,True,indoor,,,,,,,,,,Indoor/dome game
-401874432,Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,Camping World Stadium,False,ok,MLB,61.0,51.0,70.0,4.603116368,6.904674552,0.0,0.0,0.0,No meaningful precipitation signal
+401874430,USC,Ole Miss,2026-12-31 20:45:00+00:00,Allegiant Stadium,True,indoor,,,,,,,,,,Indoor/dome game
+401923399,Ohio,North Dakota State,2027-01-02 21:30:00+00:00,Arizona Stadium,False,ok,TWC,58.0,45.0,62.0,19.563244564,29.920256392000002,80.0,0.08,0.0,Measurable precipitation forecast
+401874321,Texas,Wake Forest,2027-01-02 01:00:00+00:00,Rose Bowl,False,ok,LOX,56.0,53.0,90.0,8.055453644,11.50779092,95.0,0.71,0.0,Measurable precipitation forecast
+401874432,Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,Camping World Stadium,False,ok,MLB,60.0,42.0,51.0,4.603116368,6.904674552,0.0,0.0,0.0,No meaningful precipitation signal
 401874431,Baylor,Missouri,2027-01-01 00:30:00+00:00,NRG Stadium,True,indoor,,,,,,,,,,Indoor/dome game
 401874320,Iowa,Notre Dame,2027-01-01 17:00:00+00:00,AT&T Stadium,True,indoor,,,,,,,,,,Indoor/dome game
-401874430,USC,Ole Miss,2026-12-31 20:45:00+00:00,Allegiant Stadium,True,indoor,,,,,,,,,,Indoor/dome game
-401874429,Florida,Nebraska,2026-12-31 17:00:00+00:00,Raymond James Stadium,False,ok,TBW,57.0,46.0,65.0,8.055453644,13.809349104,0.0,0.0,0.0,No meaningful precipitation signal
-401874395,Iowa State,LSU,2027-01-03 00:30:00+00:00,Simmons Bank Liberty Stadium,False,ok,MEG,60.0,56.0,87.0,4.603116368,10.357011828,15.0,0.01,0.0,No meaningful precipitation signal
+401874395,Iowa State,LSU,2027-01-03 00:30:00+00:00,Simmons Bank Liberty Stadium,False,ok,MEG,60.0,55.0,84.0,3.452337276,9.206232736,17.0,0.0,0.0,No meaningful precipitation signal
