@@ -1,5 +1,5 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
-401874433,Memphis,Louisiana Tech,2027-01-02 20:30:00+00:00,Gerald J. Ford Stadium,False,ok,FWD,75.0,61.0,62.0,17.26168638,29.920256392000002,7.0,0.0,0.0,No meaningful precipitation signal
+401874433,Memphis,Louisiana Tech,2027-01-02 20:30:00+00:00,Gerald J. Ford Stadium,False,ok,FWD,75.0,62.0,64.0,17.26168638,29.920256392000002,10.0,0.0,0.0,No meaningful precipitation signal
 401874396,SMU,UCLA,2026-12-31 19:00:00+00:00,Sun Bowl,False,ok,EPZ,59.0,36.0,41.0,2.301558184,5.75389546,0.0,0.0,0.0,No meaningful precipitation signal
 401874342,BYU,Georgia,2027-01-01 21:00:00+00:00,Mercedes-Benz Stadium,True,indoor,,,,,,,,,,Indoor/dome game
 401874430,USC,Ole Miss,2026-12-31 20:45:00+00:00,Allegiant Stadium,True,indoor,,,,,,,,,,Indoor/dome game
