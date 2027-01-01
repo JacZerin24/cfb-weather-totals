@@ -6,7 +6,7 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Prospective performance
 
-- Official decisions graded: 134
+- Official decisions graded: 135
 - Official entries graded: 7
 - Record: 4-3-0 pushes
 - Win rate: 57.14%
@@ -23,11 +23,11 @@ This status never authorizes wagering automatically. REVIEW_ELIGIBLE means only 
 
 ## Calibration
 
-- Calibration decisions: 131
+- Calibration decisions: 132
 - Brier score: 0.252
 - Empirical base-rate Brier: 0.250
-- Mean predicted P(OVER): 48.18%
-- Observed OVER rate: 48.85%
+- Mean predicted P(OVER): 48.17%
+- Observed OVER rate: 49.24%
 
 ## Frozen-signal stability
 
