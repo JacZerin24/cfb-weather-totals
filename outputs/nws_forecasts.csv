@@ -1,7 +1,6 @@
 game_id,away_team,home_team,start_date,venue_name,game_indoors,nws_status,nws_office,temperature_f,dewpoint_f,humidity,wind_mph,wind_gust_mph,precip_probability_pct,precipitation,snowfall,weather_summary
 401874433,Memphis,Louisiana Tech,2027-01-02 20:30:00+00:00,Gerald J. Ford Stadium,False,ok,FWD,75.0,61.0,62.0,16.110907288,29.920256392000002,6.0,0.0,0.0,No meaningful precipitation signal
-401874342,BYU,Georgia,2027-01-01 21:00:00+00:00,Mercedes-Benz Stadium,True,indoor,,,,,,,,,,Indoor/dome game
-401923399,Ohio,North Dakota State,2027-01-02 21:30:00+00:00,Arizona Stadium,False,ok,TWC,58.0,44.0,60.0,19.563244564,28.7694773,32.0,0.030000000000000002,0.0,Measurable precipitation forecast
-401874321,Texas,Wake Forest,2027-01-02 01:00:00+00:00,Rose Bowl,False,ok,LOX,59.0,56.0,91.0,10.357011828,13.809349104,100.0,0.7300000000000001,0.0,Measurable precipitation forecast
-401874432,Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,Camping World Stadium,False,ok,MLB,61.0,42.0,50.0,4.603116368,8.055453644,0.0,0.0,0.0,No meaningful precipitation signal
-401874395,Iowa State,LSU,2027-01-03 00:30:00+00:00,Simmons Bank Liberty Stadium,False,ok,MEG,60.0,56.0,87.0,4.603116368,10.357011828,33.0,0.01,0.0,Low precipitation chance
+401923399,Ohio,North Dakota State,2027-01-02 21:30:00+00:00,Arizona Stadium,False,ok,TWC,58.0,45.0,63.0,20.714023656,31.071035484,51.0,0.060000000000000005,0.0,Measurable precipitation forecast
+401874432,Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,Camping World Stadium,False,ok,MLB,60.0,43.0,53.0,4.603116368,8.055453644,0.0,0.0,0.0,No meaningful precipitation signal
+401874321,Texas,Wake Forest,2027-01-02 21:00:00+00:00,Rose Bowl,False,ok,LOX,59.0,42.0,53.0,8.055453644,11.50779092,1.0,0.0,0.0,No meaningful precipitation signal
+401874395,Iowa State,LSU,2027-01-03 00:30:00+00:00,Simmons Bank Liberty Stadium,False,ok,MEG,60.0,57.0,90.0,4.603116368,10.357011828,4.0,0.01,0.0,No meaningful precipitation signal
